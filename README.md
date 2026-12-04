@@ -14,7 +14,7 @@ report (`PHASEn.md`).
 | 0 | Diagnosis of RAPID-W and of the TOF method of the thesis | done |
 | 1 | Arrival times of the direct waves | done |
 | 2 | Direction-dependent velocity models (isotropic, Mindlin, Bayesian Mindlin fit, PINN) | done |
-| 3 | Features of the waves scattered at the damage | planned |
+| 3 | Features of the waves scattered at the damage | done |
 | 4 | Probabilistic TOF map | planned |
 | 5 | Fusion with RAPID-W | planned |
 | 6 | Uncertainty and calibration | planned |
