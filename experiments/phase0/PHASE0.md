@@ -4,7 +4,6 @@ OGW 1 (23 °C), 40 kHz, all 28 damage positions, damage coordinates from thesis 
 Run with
 
 ```powershell
-$env:PYTHONPATH = "src"
 python experiments/phase0/phase0_diagnosis.py --data-dir D:\path\to\arrays
 python experiments/phase0/plot_phase0.py
 ```

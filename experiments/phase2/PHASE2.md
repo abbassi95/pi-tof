@@ -5,7 +5,7 @@ estimate, median over the 60 baselines) and one ray direction. The models predic
 t = t0 + d / v(φ), where φ is the ray direction. Run with
 
 ```powershell
-$env:PYTHONPATH = "src;experiments/phase2"
+$env:PYTHONPATH = "experiments/phase2"
 python experiments/phase2/phase2_velocity.py
 python experiments/phase2/plot_phase2.py
 ```

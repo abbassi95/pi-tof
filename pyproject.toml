@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pi-tof"
+version = "0.0.1"
+description = "Physics-informed probabilistic time-of-flight damage localisation, fused with RAPID-W"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [{ name = "Abderrahim Abbassi" }]
+dependencies = [
+    "numpy>=1.22",
+    "matplotlib>=3.5",
+    "rapidw @ git+https://github.com/abbassi95/RAPID-W.git",
+]
+keywords = ["structural health monitoring", "guided waves", "time of flight", "damage localization",
+            "physics-informed neural network", "uncertainty"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

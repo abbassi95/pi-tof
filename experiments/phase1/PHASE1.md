@@ -4,7 +4,7 @@ OGW 1 (23 °C), healthy data only: 60 baselines, all 66 transducer pairs, raw si
 12 excitation frequencies. Run with
 
 ```powershell
-$env:PYTHONPATH = "src;experiments/phase1"
+$env:PYTHONPATH = "experiments/phase1"
 python experiments/phase1/phase1_arrival_times.py --data-dir D:\path\to\arrays
 python experiments/phase1/plot_phase1.py
 ```
