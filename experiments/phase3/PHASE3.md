@@ -102,10 +102,61 @@ echoes earlier, not later.
    TOF map should treat this part (a change of the direct wave, as in RAPID) separately from the
    separate echoes.
 
+## Refit of the velocity models with the long diagonals kept (option B)
+
+Run with `python experiments/phase3/velocity_refit.py` after `phase3_echo.py` (about 50 minutes with the
+cross-validation), then `python experiments/phase3/plot_refit.py`. Results are in
+`results/summary_refit.json`.
+
+The likelihood is now a plain Gaussian, without the outlier component of Phase 2. Pairs are removed only
+by a check that uses no damage labels: the difference peak - onset of Phase 1 grows linearly with the
+distance (-7.9 µs + 0.61 µs/cm, SD 8.4 µs from the median absolute deviation); where a pair deviates by more than 3 SD, the peak
+estimate has locked onto another packet. This flags 12 pairs: the six row pairs with T6 or T7 already
+found in Phase 1, (2-8), and five long diagonals (2-12, 5-7, 5-8, 6-7, 6-8). Two variants:
+
+- B1: the 54 pairs that pass the check. The late diagonals (1-12) and (1-11) stay in.
+- B2: all 66 pairs; for the flagged ones the arrival time is the onset plus the fitted line.
+
+![Velocity refit](results/phase3_velocity_refit.png)
+
+| | B1: M0 | B1: M2 | B1: M3 | B2: M0 | B2: M2 | B2: M3 |
+|---|---|---|---|---|---|---|
+| v at 0° (m/s) | 1166 | 1270 | 1270 | 1165 | 1142 | 1136 |
+| v at 30° | 1166 | 1190 | 1090 | 1165 | 1108 | 1080 |
+| v at 150° | 1166 | 1293 | 1272 | 1165 | 1210 | 1216 |
+| direct waves, 11-fold (µs) | 8.6 | 6.7 | 4.4 | 9.9 | 10.3 | 7.1 |
+| direct waves, one transducer out (µs) | 8.8 | 5.5 | 5.3 | 9.9 | 11.4 | 9.4 |
+| echo offset, excess path above 10 cm (µs) | +1.2 | +5.9 | +2.2 | +0.3 | +1.0 | +1.8 |
+| delay-and-sum, mean (median) (cm) | 6.6 (4.8) | 8.3 (4.8) | 7.5 (5.4) | 6.8 (5.3) | 7.6 (6.9) | 7.7 (6.7) |
+
+The cross-validation errors are not comparable with Phase 2, because the likelihood and the set of pairs
+differ. Paired bootstrap, 90 % intervals: in B1, M3 - M0 on held-out direct waves is -6.0 to -2.4 µs
+(11-fold) and -5.7 to -2.4 µs (one transducer out); M3 - M2 is -4.4 to 0.3 and -2.6 to 1.5 µs. For the
+delay-and-sum error, M2 - M0 is 0.0 to 3.8 cm (B1) and -0.3 to 1.8 cm (B2), M3 - M0 -0.6 to 2.3 cm (B1)
+and -0.3 to 2.1 cm (B2).
+
+What changes:
+
+- The late echoes are explained. With the diagonals kept, M2 and M3 predict the far echoes to within
+  2-6 µs instead of 12-16 µs. The outlier component of Phase 2 had removed the information that the
+  velocity is lower towards the diagonals, and the Mindlin shape then extrapolated too fast into the
+  directions without pairs.
+- The localisation check no longer separates the models clearly. M0 is still slightly better, but the
+  intervals touch or include zero.
+- In B1, M3 predicts held-out direct waves better than M0 and, less clearly, better than M2. Its curve
+  has small steps near 70°, 120° and 165° and drops to about 1080 m/s at 30-45°, where only the
+  diagonal (1-12) constrains it. This part is not supported by any other pair.
+- B2 brings the row pairs (1-6) and (7-12) back with onset times that are themselves late, and
+  pulls v at 0° down to about 1140 m/s, below the other row pairs. The onset correction is not reliable
+  for these pairs, so B1 is the cleaner variant.
+- The steps in the M3 curve come from the mapping of wave-front direction to ray direction where the
+  skew angle changes fast. They need smoothing before M3 is used in a map.
+
 ## Files
 
 - `phase3_echo.py`: all computations.
 - `plot_phase3.py`: the figure above.
 - `results/echo_snr_obs.npz`, `results/echo_snr_fixed.npz`: z(t) (28, 636, 36), time axis, noise floor,
   start of the direct wave per path, chosen baselines.
-- `results/velocity_models.npz`: v(φ) on a 0.5° grid and t0 for M0, M2 and M3.
+- `results/velocity_models.npz`: v(φ) on a 0.5° grid and t0 for M0, M2 and M3 (Phase 2 fits).
+- `velocity_refit.py`, `plot_refit.py`: the refit B1/B2; `results/velocity_models_refit.npz` holds its curves.
