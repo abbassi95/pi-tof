@@ -15,7 +15,7 @@ report (`PHASEn.md`).
 | 1 | Arrival times of the direct waves | done |
 | 2 | Direction-dependent velocity models (isotropic, Mindlin, Bayesian Mindlin fit, PINN) | done |
 | 3 | Features of the waves scattered at the damage | done |
-| 4 | Probabilistic TOF map | planned |
+| 4 | Probabilistic TOF map | done |
 | 5 | Fusion with RAPID-W | planned |
 | 6 | Uncertainty and calibration | planned |
 | 7 | Evaluation on all damage cases | planned |
