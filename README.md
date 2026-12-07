@@ -23,7 +23,7 @@ report (`PHASEn.md`).
 
 ## Data
 
-Open Guided Waves (OGW) dataset 1, CFRP plate with 12 transducers, healthy baselines and 28 damage
+Open Guided Waves (OGW) dataset 1 (Open Source), CFRP plate with 12 transducers, healthy baselines and 28 damage
 positions. The code expects the arrays prepared by RAPID-W; pass the folder with `--data-dir` or set
 `RAPIDW_DATA_DIR`.
 
