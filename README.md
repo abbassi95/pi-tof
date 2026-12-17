@@ -7,8 +7,8 @@ a physics-informed neural network (PINN). A particle filter searches for the dam
 TOF score, and the score is combined with the RAPID-W map. The fused map is turned into a calibrated
 probability map of the damage position. A report layer that describes the result in text is planned.
 
-This is work in progress. The experiments are in `experiments/`, one folder per phase. Phases 0 to 4
-have a report (`PHASEn.md`); Phases 5 to 8 are summarised below.
+This is work in progress. The experiments are in `experiments/`, one folder per phase. Each phase
+has a report (`PHASEn.md` in its folder); the main results are summarised below.
 
 | Phase | Content | Status |
 |---|---|---|
