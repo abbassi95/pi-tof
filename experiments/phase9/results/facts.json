@@ -1,0 +1,1613 @@
+{
+ "general": {
+  "frequency_khz": 40,
+  "n_validation_damages": 28,
+  "credible_levels_percent": [
+   50,
+   90
+  ],
+  "within_threshold_cm": 3,
+  "validation_mean_error_cm": 3.7,
+  "validation_median_error_cm": 2.6,
+  "validation_within_3cm": 17,
+  "validation_region90_inside": 24,
+  "rapidw_mean_error_cm": 9.5,
+  "thesis_tof_mean_error_cm": 5.9,
+  "largest_validation_errors": "D4 (13.1 cm) and D17 (10.9 cm), both close to the left plate edge",
+  "median_region90_area_cm2": 85
+ },
+ "damages": [
+  {
+   "damage": "D1",
+   "estimate_x_cm": 4.3,
+   "estimate_y_cm": 40.4,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 67,
+   "region90_parts": 1,
+   "region90_length_cm": 23.1,
+   "region90_width_cm": 3.1,
+   "region90_angle_deg": 87,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 14,
+   "region50_parts": 1,
+   "region50_length_cm": 8.8,
+   "region50_width_cm": 1.9,
+   "nearest_edge": "left (x = 0)",
+   "distance_to_nearest_edge_cm": 4.3,
+   "nearest_transducer": "T6",
+   "distance_to_nearest_transducer_cm": 6.6,
+   "tof_map_peak_x_cm": 5.0,
+   "tof_map_peak_y_cm": 43.0,
+   "rapidw_map_peak_x_cm": 5.0,
+   "rapidw_map_peak_y_cm": 20.0,
+   "tof_rapidw_peak_distance_cm": 23.0,
+   "strongest_echo_paths": [
+    {
+     "path": "T5-T7",
+     "echo_score": 2.55
+    },
+    {
+     "path": "T3-T7",
+     "echo_score": 2.51
+    },
+    {
+     "path": "T6-T7",
+     "echo_score": 2.29
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T6-T12",
+     "damage_index": 0.0265
+    },
+    {
+     "path": "T6-T7",
+     "damage_index": 0.0121
+    },
+    {
+     "path": "T5-T12",
+     "damage_index": 0.0081
+    }
+   ],
+   "warnings": [
+    "estimate within 8 cm of the left (x = 0) edge; the largest validation errors were for damages close to an edge",
+    "the TOF and RAPID-W maps disagree by more than 10 cm"
+   ],
+   "region90_size_vs_median": "smaller or equal"
+  },
+  {
+   "damage": "D2",
+   "estimate_x_cm": 4.7,
+   "estimate_y_cm": 38.2,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 79,
+   "region90_parts": 1,
+   "region90_length_cm": 25.7,
+   "region90_width_cm": 3.2,
+   "region90_angle_deg": 88,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 23,
+   "region50_parts": 1,
+   "region50_length_cm": 12.6,
+   "region50_width_cm": 1.9,
+   "nearest_edge": "left (x = 0)",
+   "distance_to_nearest_edge_cm": 4.7,
+   "nearest_transducer": "T6",
+   "distance_to_nearest_transducer_cm": 8.8,
+   "tof_map_peak_x_cm": 5.0,
+   "tof_map_peak_y_cm": 40.0,
+   "rapidw_map_peak_x_cm": 5.0,
+   "rapidw_map_peak_y_cm": 20.0,
+   "tof_rapidw_peak_distance_cm": 20.0,
+   "strongest_echo_paths": [
+    {
+     "path": "T6-T11",
+     "echo_score": 3.03
+    },
+    {
+     "path": "T6-T12",
+     "echo_score": 2.62
+    },
+    {
+     "path": "T5-T11",
+     "echo_score": 2.41
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T6-T12",
+     "damage_index": 0.0418
+    },
+    {
+     "path": "T6-T11",
+     "damage_index": 0.0174
+    },
+    {
+     "path": "T5-T12",
+     "damage_index": 0.0147
+    }
+   ],
+   "warnings": [
+    "estimate within 8 cm of the left (x = 0) edge; the largest validation errors were for damages close to an edge",
+    "the TOF and RAPID-W maps disagree by more than 10 cm"
+   ],
+   "region90_size_vs_median": "smaller or equal"
+  },
+  {
+   "damage": "D3",
+   "estimate_x_cm": 4.3,
+   "estimate_y_cm": 41.1,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 70,
+   "region90_parts": 1,
+   "region90_length_cm": 26.1,
+   "region90_width_cm": 3.1,
+   "region90_angle_deg": 87,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 13,
+   "region50_parts": 1,
+   "region50_length_cm": 8.5,
+   "region50_width_cm": 1.8,
+   "nearest_edge": "left (x = 0)",
+   "distance_to_nearest_edge_cm": 4.3,
+   "nearest_transducer": "T6",
+   "distance_to_nearest_transducer_cm": 6.0,
+   "tof_map_peak_x_cm": 3.0,
+   "tof_map_peak_y_cm": 39.0,
+   "rapidw_map_peak_x_cm": 5.0,
+   "rapidw_map_peak_y_cm": 20.0,
+   "tof_rapidw_peak_distance_cm": 19.1,
+   "strongest_echo_paths": [
+    {
+     "path": "T3-T7",
+     "echo_score": 2.26
+    },
+    {
+     "path": "T6-T9",
+     "echo_score": 2.2
+    },
+    {
+     "path": "T3-T8",
+     "echo_score": 1.91
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T6-T12",
+     "damage_index": 0.0101
+    },
+    {
+     "path": "T6-T9",
+     "damage_index": 0.0054
+    },
+    {
+     "path": "T6-T7",
+     "damage_index": 0.0039
+    }
+   ],
+   "warnings": [
+    "estimate within 8 cm of the left (x = 0) edge; the largest validation errors were for damages close to an edge",
+    "the TOF and RAPID-W maps disagree by more than 10 cm"
+   ],
+   "region90_size_vs_median": "smaller or equal"
+  },
+  {
+   "damage": "D4",
+   "estimate_x_cm": 4.3,
+   "estimate_y_cm": 27.0,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 73,
+   "region90_parts": 1,
+   "region90_length_cm": 25.7,
+   "region90_width_cm": 3.1,
+   "region90_angle_deg": 88,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 25,
+   "region50_parts": 1,
+   "region50_length_cm": 15.6,
+   "region50_width_cm": 1.8,
+   "nearest_edge": "left (x = 0)",
+   "distance_to_nearest_edge_cm": 4.3,
+   "nearest_transducer": "T6",
+   "distance_to_nearest_transducer_cm": 20.0,
+   "tof_map_peak_x_cm": 3.0,
+   "tof_map_peak_y_cm": 26.0,
+   "rapidw_map_peak_x_cm": 5.0,
+   "rapidw_map_peak_y_cm": 20.0,
+   "tof_rapidw_peak_distance_cm": 6.3,
+   "strongest_echo_paths": [
+    {
+     "path": "T6-T11",
+     "echo_score": 2.7
+    },
+    {
+     "path": "T6-T12",
+     "echo_score": 2.38
+    },
+    {
+     "path": "T3-T7",
+     "echo_score": 2.31
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T6-T12",
+     "damage_index": 0.0322
+    },
+    {
+     "path": "T6-T11",
+     "damage_index": 0.0098
+    },
+    {
+     "path": "T6-T7",
+     "damage_index": 0.0067
+    }
+   ],
+   "warnings": [
+    "estimate within 8 cm of the left (x = 0) edge; the largest validation errors were for damages close to an edge"
+   ],
+   "region90_size_vs_median": "smaller or equal"
+  },
+  {
+   "damage": "D5",
+   "estimate_x_cm": 24.3,
+   "estimate_y_cm": 39.8,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 53,
+   "region90_parts": 2,
+   "region90_length_cm": 9.2,
+   "region90_width_cm": 4.8,
+   "region90_angle_deg": 84,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 9,
+   "region50_parts": 1,
+   "region50_length_cm": 4.9,
+   "region50_width_cm": 2.0,
+   "nearest_edge": "top (y = 50)",
+   "distance_to_nearest_edge_cm": 10.2,
+   "nearest_transducer": "T4",
+   "distance_to_nearest_transducer_cm": 7.9,
+   "tof_map_peak_x_cm": 23.0,
+   "tof_map_peak_y_cm": 40.0,
+   "rapidw_map_peak_x_cm": 25.0,
+   "rapidw_map_peak_y_cm": 42.0,
+   "tof_rapidw_peak_distance_cm": 2.8,
+   "strongest_echo_paths": [
+    {
+     "path": "T4-T7",
+     "echo_score": 1.89
+    },
+    {
+     "path": "T4-T9",
+     "echo_score": 1.83
+    },
+    {
+     "path": "T4-T11",
+     "echo_score": 1.81
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T3-T12",
+     "damage_index": 0.0079
+    },
+    {
+     "path": "T4-T7",
+     "damage_index": 0.0065
+    },
+    {
+     "path": "T1-T10",
+     "damage_index": 0.0043
+    }
+   ],
+   "warnings": [
+    "the 90 % region has 2 separate parts; the length and width refer to the largest"
+   ],
+   "region90_size_vs_median": "smaller or equal"
+  },
+  {
+   "damage": "D6",
+   "estimate_x_cm": 25.7,
+   "estimate_y_cm": 39.5,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 23,
+   "region90_parts": 1,
+   "region90_length_cm": 6.8,
+   "region90_width_cm": 3.5,
+   "region90_angle_deg": 77,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 6,
+   "region50_parts": 1,
+   "region50_length_cm": 3.3,
+   "region50_width_cm": 2.1,
+   "nearest_edge": "top (y = 50)",
+   "distance_to_nearest_edge_cm": 10.5,
+   "nearest_transducer": "T3",
+   "distance_to_nearest_transducer_cm": 8.2,
+   "tof_map_peak_x_cm": 26.0,
+   "tof_map_peak_y_cm": 39.0,
+   "rapidw_map_peak_x_cm": 26.0,
+   "rapidw_map_peak_y_cm": 42.0,
+   "tof_rapidw_peak_distance_cm": 3.0,
+   "strongest_echo_paths": [
+    {
+     "path": "T3-T11",
+     "echo_score": 2.14
+    },
+    {
+     "path": "T1-T10",
+     "echo_score": 2.13
+    },
+    {
+     "path": "T3-T12",
+     "echo_score": 1.91
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T3-T12",
+     "damage_index": 0.0129
+    },
+    {
+     "path": "T1-T10",
+     "damage_index": 0.0092
+    },
+    {
+     "path": "T3-T8",
+     "damage_index": 0.0055
+    }
+   ],
+   "warnings": [],
+   "region90_size_vs_median": "smaller or equal"
+  },
+  {
+   "damage": "D7",
+   "estimate_x_cm": 24.8,
+   "estimate_y_cm": 40.2,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 29,
+   "region90_parts": 1,
+   "region90_length_cm": 7.9,
+   "region90_width_cm": 3.8,
+   "region90_angle_deg": 98,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 7,
+   "region50_parts": 1,
+   "region50_length_cm": 4.8,
+   "region50_width_cm": 1.9,
+   "nearest_edge": "top (y = 50)",
+   "distance_to_nearest_edge_cm": 9.8,
+   "nearest_transducer": "T4",
+   "distance_to_nearest_transducer_cm": 7.8,
+   "tof_map_peak_x_cm": 24.0,
+   "tof_map_peak_y_cm": 40.0,
+   "rapidw_map_peak_x_cm": 25.0,
+   "rapidw_map_peak_y_cm": 42.0,
+   "tof_rapidw_peak_distance_cm": 2.2,
+   "strongest_echo_paths": [
+    {
+     "path": "T4-T7",
+     "echo_score": 2.26
+    },
+    {
+     "path": "T1-T7",
+     "echo_score": 2.16
+    },
+    {
+     "path": "T1-T10",
+     "echo_score": 2.1
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T3-T12",
+     "damage_index": 0.0101
+    },
+    {
+     "path": "T4-T7",
+     "damage_index": 0.0094
+    },
+    {
+     "path": "T1-T10",
+     "damage_index": 0.0065
+    }
+   ],
+   "warnings": [],
+   "region90_size_vs_median": "smaller or equal"
+  },
+  {
+   "damage": "D8",
+   "estimate_x_cm": 25.2,
+   "estimate_y_cm": 39.1,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 63,
+   "region90_parts": 1,
+   "region90_length_cm": 12.0,
+   "region90_width_cm": 5.3,
+   "region90_angle_deg": 73,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 14,
+   "region50_parts": 1,
+   "region50_length_cm": 6.2,
+   "region50_width_cm": 2.5,
+   "nearest_edge": "top (y = 50)",
+   "distance_to_nearest_edge_cm": 10.9,
+   "nearest_transducer": "T3",
+   "distance_to_nearest_transducer_cm": 8.8,
+   "tof_map_peak_x_cm": 25.0,
+   "tof_map_peak_y_cm": 38.0,
+   "rapidw_map_peak_x_cm": 24.0,
+   "rapidw_map_peak_y_cm": 7.0,
+   "tof_rapidw_peak_distance_cm": 31.0,
+   "strongest_echo_paths": [
+    {
+     "path": "T1-T7",
+     "echo_score": 2.55
+    },
+    {
+     "path": "T1-T10",
+     "echo_score": 2.51
+    },
+    {
+     "path": "T3-T11",
+     "echo_score": 2.1
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T1-T10",
+     "damage_index": 0.0132
+    },
+    {
+     "path": "T3-T12",
+     "damage_index": 0.0075
+    },
+    {
+     "path": "T3-T8",
+     "damage_index": 0.0056
+    }
+   ],
+   "warnings": [
+    "the TOF and RAPID-W maps disagree by more than 10 cm"
+   ],
+   "region90_size_vs_median": "smaller or equal"
+  },
+  {
+   "damage": "D9",
+   "estimate_x_cm": 19.0,
+   "estimate_y_cm": 32.9,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 132,
+   "region90_parts": 2,
+   "region90_length_cm": 20.4,
+   "region90_width_cm": 6.2,
+   "region90_angle_deg": 80,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 30,
+   "region50_parts": 1,
+   "region50_length_cm": 8.7,
+   "region50_width_cm": 3.5,
+   "nearest_edge": "top (y = 50)",
+   "distance_to_nearest_edge_cm": 17.1,
+   "nearest_transducer": "T4",
+   "distance_to_nearest_transducer_cm": 14.2,
+   "tof_map_peak_x_cm": 19.0,
+   "tof_map_peak_y_cm": 34.0,
+   "rapidw_map_peak_x_cm": 20.0,
+   "rapidw_map_peak_y_cm": 42.0,
+   "tof_rapidw_peak_distance_cm": 8.1,
+   "strongest_echo_paths": [
+    {
+     "path": "T4-T10",
+     "echo_score": 2.49
+    },
+    {
+     "path": "T4-T11",
+     "echo_score": 2.26
+    },
+    {
+     "path": "T4-T9",
+     "echo_score": 2.01
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T4-T11",
+     "damage_index": 0.0058
+    },
+    {
+     "path": "T6-T7",
+     "damage_index": 0.0036
+    },
+    {
+     "path": "T4-T7",
+     "damage_index": 0.0036
+    }
+   ],
+   "warnings": [
+    "the 90 % region has 2 separate parts; the length and width refer to the largest"
+   ],
+   "region90_size_vs_median": "larger"
+  },
+  {
+   "damage": "D10",
+   "estimate_x_cm": 17.6,
+   "estimate_y_cm": 28.4,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 79,
+   "region90_parts": 1,
+   "region90_length_cm": 16.3,
+   "region90_width_cm": 4.9,
+   "region90_angle_deg": 82,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 22,
+   "region50_parts": 1,
+   "region50_length_cm": 9.0,
+   "region50_width_cm": 2.6,
+   "nearest_edge": "left (x = 0)",
+   "distance_to_nearest_edge_cm": 17.6,
+   "nearest_transducer": "T4",
+   "distance_to_nearest_transducer_cm": 18.9,
+   "tof_map_peak_x_cm": 18.0,
+   "tof_map_peak_y_cm": 31.0,
+   "rapidw_map_peak_x_cm": 19.0,
+   "rapidw_map_peak_y_cm": 29.0,
+   "tof_rapidw_peak_distance_cm": 2.2,
+   "strongest_echo_paths": [
+    {
+     "path": "T4-T10",
+     "echo_score": 2.27
+    },
+    {
+     "path": "T4-T11",
+     "echo_score": 2.17
+    },
+    {
+     "path": "T4-T9",
+     "echo_score": 2.04
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T4-T11",
+     "damage_index": 0.0052
+    },
+    {
+     "path": "T3-T12",
+     "damage_index": 0.0048
+    },
+    {
+     "path": "T5-T12",
+     "damage_index": 0.0035
+    }
+   ],
+   "warnings": [],
+   "region90_size_vs_median": "smaller or equal"
+  },
+  {
+   "damage": "D11",
+   "estimate_x_cm": 18.5,
+   "estimate_y_cm": 31.8,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 73,
+   "region90_parts": 1,
+   "region90_length_cm": 14.2,
+   "region90_width_cm": 5.1,
+   "region90_angle_deg": 86,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 21,
+   "region50_parts": 1,
+   "region50_length_cm": 8.2,
+   "region50_width_cm": 2.7,
+   "nearest_edge": "top (y = 50)",
+   "distance_to_nearest_edge_cm": 18.2,
+   "nearest_transducer": "T4",
+   "distance_to_nearest_transducer_cm": 15.4,
+   "tof_map_peak_x_cm": 19.0,
+   "tof_map_peak_y_cm": 32.0,
+   "rapidw_map_peak_x_cm": 17.0,
+   "rapidw_map_peak_y_cm": 25.0,
+   "tof_rapidw_peak_distance_cm": 7.3,
+   "strongest_echo_paths": [
+    {
+     "path": "T4-T10",
+     "echo_score": 2.45
+    },
+    {
+     "path": "T4-T11",
+     "echo_score": 2.15
+    },
+    {
+     "path": "T4-T9",
+     "echo_score": 2.05
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T4-T11",
+     "damage_index": 0.005
+    },
+    {
+     "path": "T5-T12",
+     "damage_index": 0.0041
+    },
+    {
+     "path": "T4-T7",
+     "damage_index": 0.0037
+    }
+   ],
+   "warnings": [],
+   "region90_size_vs_median": "smaller or equal"
+  },
+  {
+   "damage": "D12",
+   "estimate_x_cm": 20.0,
+   "estimate_y_cm": 26.3,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 149,
+   "region90_parts": 1,
+   "region90_length_cm": 19.6,
+   "region90_width_cm": 7.5,
+   "region90_angle_deg": 88,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 41,
+   "region50_parts": 1,
+   "region50_length_cm": 9.9,
+   "region50_width_cm": 4.3,
+   "nearest_edge": "left (x = 0)",
+   "distance_to_nearest_edge_cm": 20.0,
+   "nearest_transducer": "T4",
+   "distance_to_nearest_transducer_cm": 20.8,
+   "tof_map_peak_x_cm": 21.0,
+   "tof_map_peak_y_cm": 27.0,
+   "rapidw_map_peak_x_cm": 17.0,
+   "rapidw_map_peak_y_cm": 23.0,
+   "tof_rapidw_peak_distance_cm": 5.7,
+   "strongest_echo_paths": [
+    {
+     "path": "T4-T10",
+     "echo_score": 2.29
+    },
+    {
+     "path": "T4-T11",
+     "echo_score": 2.25
+    },
+    {
+     "path": "T4-T9",
+     "echo_score": 2.15
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T4-T11",
+     "damage_index": 0.0049
+    },
+    {
+     "path": "T4-T10",
+     "damage_index": 0.0044
+    },
+    {
+     "path": "T2-T12",
+     "damage_index": 0.004
+    }
+   ],
+   "warnings": [],
+   "region90_size_vs_median": "larger"
+  },
+  {
+   "damage": "D13",
+   "estimate_x_cm": 31.6,
+   "estimate_y_cm": 20.9,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 264,
+   "region90_parts": 2,
+   "region90_length_cm": 32.5,
+   "region90_width_cm": 8.5,
+   "region90_angle_deg": 98,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 80,
+   "region50_parts": 2,
+   "region50_length_cm": 14.7,
+   "region50_width_cm": 4.8,
+   "nearest_edge": "right (x = 50)",
+   "distance_to_nearest_edge_cm": 18.4,
+   "nearest_transducer": "T9",
+   "distance_to_nearest_transducer_cm": 18.1,
+   "tof_map_peak_x_cm": 31.0,
+   "tof_map_peak_y_cm": 18.0,
+   "rapidw_map_peak_x_cm": 36.0,
+   "rapidw_map_peak_y_cm": 13.0,
+   "tof_rapidw_peak_distance_cm": 7.1,
+   "strongest_echo_paths": [
+    {
+     "path": "T6-T9",
+     "echo_score": 1.94
+    },
+    {
+     "path": "T5-T7",
+     "echo_score": 1.78
+    },
+    {
+     "path": "T3-T12",
+     "echo_score": 1.74
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T3-T12",
+     "damage_index": 0.0057
+    },
+    {
+     "path": "T2-T8",
+     "damage_index": 0.0045
+    },
+    {
+     "path": "T2-T12",
+     "damage_index": 0.0038
+    }
+   ],
+   "warnings": [
+    "the 90 % region has 2 separate parts; the length and width refer to the largest"
+   ],
+   "region90_size_vs_median": "larger"
+  },
+  {
+   "damage": "D14",
+   "estimate_x_cm": 32.6,
+   "estimate_y_cm": 23.4,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 260,
+   "region90_parts": 1,
+   "region90_length_cm": 34.5,
+   "region90_width_cm": 8.4,
+   "region90_angle_deg": 99,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 71,
+   "region50_parts": 2,
+   "region50_length_cm": 13.7,
+   "region50_width_cm": 4.6,
+   "nearest_edge": "right (x = 50)",
+   "distance_to_nearest_edge_cm": 17.4,
+   "nearest_transducer": "T9",
+   "distance_to_nearest_transducer_cm": 20.7,
+   "tof_map_peak_x_cm": 28.0,
+   "tof_map_peak_y_cm": 38.0,
+   "rapidw_map_peak_x_cm": 33.0,
+   "rapidw_map_peak_y_cm": 24.0,
+   "tof_rapidw_peak_distance_cm": 14.9,
+   "strongest_echo_paths": [
+    {
+     "path": "T5-T7",
+     "echo_score": 2.34
+    },
+    {
+     "path": "T6-T9",
+     "echo_score": 2.22
+    },
+    {
+     "path": "T6-T7",
+     "echo_score": 2.18
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T3-T8",
+     "damage_index": 0.008
+    },
+    {
+     "path": "T2-T9",
+     "damage_index": 0.0071
+    },
+    {
+     "path": "T3-T12",
+     "damage_index": 0.0066
+    }
+   ],
+   "warnings": [
+    "the TOF and RAPID-W maps disagree by more than 10 cm"
+   ],
+   "region90_size_vs_median": "larger"
+  },
+  {
+   "damage": "D15",
+   "estimate_x_cm": 31.7,
+   "estimate_y_cm": 23.5,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 236,
+   "region90_parts": 1,
+   "region90_length_cm": 30.6,
+   "region90_width_cm": 8.3,
+   "region90_angle_deg": 94,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 72,
+   "region50_parts": 2,
+   "region50_length_cm": 17.5,
+   "region50_width_cm": 4.0,
+   "nearest_edge": "right (x = 50)",
+   "distance_to_nearest_edge_cm": 18.3,
+   "nearest_transducer": "T9",
+   "distance_to_nearest_transducer_cm": 20.7,
+   "tof_map_peak_x_cm": 29.0,
+   "tof_map_peak_y_cm": 16.0,
+   "rapidw_map_peak_x_cm": 33.0,
+   "rapidw_map_peak_y_cm": 26.0,
+   "tof_rapidw_peak_distance_cm": 10.8,
+   "strongest_echo_paths": [
+    {
+     "path": "T2-T9",
+     "echo_score": 1.89
+    },
+    {
+     "path": "T2-T11",
+     "echo_score": 1.88
+    },
+    {
+     "path": "T6-T9",
+     "echo_score": 1.81
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T2-T9",
+     "damage_index": 0.0062
+    },
+    {
+     "path": "T1-T10",
+     "damage_index": 0.0057
+    },
+    {
+     "path": "T3-T12",
+     "damage_index": 0.0054
+    }
+   ],
+   "warnings": [
+    "the TOF and RAPID-W maps disagree by more than 10 cm"
+   ],
+   "region90_size_vs_median": "larger"
+  },
+  {
+   "damage": "D16",
+   "estimate_x_cm": 32.1,
+   "estimate_y_cm": 21.8,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 156,
+   "region90_parts": 2,
+   "region90_length_cm": 22.8,
+   "region90_width_cm": 6.8,
+   "region90_angle_deg": 91,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 34,
+   "region50_parts": 2,
+   "region50_length_cm": 10.1,
+   "region50_width_cm": 3.3,
+   "nearest_edge": "right (x = 50)",
+   "distance_to_nearest_edge_cm": 17.9,
+   "nearest_transducer": "T9",
+   "distance_to_nearest_transducer_cm": 19.1,
+   "tof_map_peak_x_cm": 45.0,
+   "tof_map_peak_y_cm": 3.0,
+   "rapidw_map_peak_x_cm": 33.0,
+   "rapidw_map_peak_y_cm": 24.0,
+   "tof_rapidw_peak_distance_cm": 24.2,
+   "strongest_echo_paths": [
+    {
+     "path": "T5-T7",
+     "echo_score": 2.09
+    },
+    {
+     "path": "T6-T9",
+     "echo_score": 2.01
+    },
+    {
+     "path": "T2-T9",
+     "echo_score": 1.97
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T2-T9",
+     "damage_index": 0.0083
+    },
+    {
+     "path": "T3-T12",
+     "damage_index": 0.0055
+    },
+    {
+     "path": "T1-T10",
+     "damage_index": 0.005
+    }
+   ],
+   "warnings": [
+    "the 90 % region has 2 separate parts; the length and width refer to the largest",
+    "the TOF and RAPID-W maps disagree by more than 10 cm"
+   ],
+   "region90_size_vs_median": "larger"
+  },
+  {
+   "damage": "D17",
+   "estimate_x_cm": 5.4,
+   "estimate_y_cm": 11.2,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 87,
+   "region90_parts": 1,
+   "region90_length_cm": 25.6,
+   "region90_width_cm": 3.5,
+   "region90_angle_deg": 93,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 18,
+   "region50_parts": 1,
+   "region50_length_cm": 9.3,
+   "region50_width_cm": 2.0,
+   "nearest_edge": "left (x = 0)",
+   "distance_to_nearest_edge_cm": 5.4,
+   "nearest_transducer": "T12",
+   "distance_to_nearest_transducer_cm": 8.2,
+   "tof_map_peak_x_cm": 7.0,
+   "tof_map_peak_y_cm": 8.0,
+   "rapidw_map_peak_x_cm": 5.0,
+   "rapidw_map_peak_y_cm": 9.0,
+   "tof_rapidw_peak_distance_cm": 2.2,
+   "strongest_echo_paths": [
+    {
+     "path": "T1-T11",
+     "echo_score": 2.5
+    },
+    {
+     "path": "T5-T10",
+     "echo_score": 2.31
+    },
+    {
+     "path": "T5-T11",
+     "echo_score": 2.09
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T6-T12",
+     "damage_index": 0.0076
+    },
+    {
+     "path": "T5-T12",
+     "damage_index": 0.0061
+    },
+    {
+     "path": "T5-T11",
+     "damage_index": 0.0053
+    }
+   ],
+   "warnings": [
+    "estimate within 8 cm of the left (x = 0) edge; the largest validation errors were for damages close to an edge"
+   ],
+   "region90_size_vs_median": "larger"
+  },
+  {
+   "damage": "D18",
+   "estimate_x_cm": 13.5,
+   "estimate_y_cm": 17.1,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 355,
+   "region90_parts": 2,
+   "region90_length_cm": 26.1,
+   "region90_width_cm": 14.2,
+   "region90_angle_deg": 80,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 86,
+   "region50_parts": 2,
+   "region50_length_cm": 16.2,
+   "region50_width_cm": 4.5,
+   "nearest_edge": "left (x = 0)",
+   "distance_to_nearest_edge_cm": 13.5,
+   "nearest_transducer": "T11",
+   "distance_to_nearest_transducer_cm": 14.1,
+   "tof_map_peak_x_cm": 13.0,
+   "tof_map_peak_y_cm": 17.0,
+   "rapidw_map_peak_x_cm": 5.0,
+   "rapidw_map_peak_y_cm": 9.0,
+   "tof_rapidw_peak_distance_cm": 11.3,
+   "strongest_echo_paths": [
+    {
+     "path": "T4-T11",
+     "echo_score": 2.33
+    },
+    {
+     "path": "T4-T10",
+     "echo_score": 2.27
+    },
+    {
+     "path": "T5-T11",
+     "echo_score": 2.04
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T1-T10",
+     "damage_index": 0.0059
+    },
+    {
+     "path": "T4-T11",
+     "damage_index": 0.0057
+    },
+    {
+     "path": "T6-T12",
+     "damage_index": 0.0054
+    }
+   ],
+   "warnings": [
+    "the 90 % region has 2 separate parts; the length and width refer to the largest",
+    "the TOF and RAPID-W maps disagree by more than 10 cm"
+   ],
+   "region90_size_vs_median": "larger"
+  },
+  {
+   "damage": "D19",
+   "estimate_x_cm": 12.9,
+   "estimate_y_cm": 19.0,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 332,
+   "region90_parts": 1,
+   "region90_length_cm": 29.7,
+   "region90_width_cm": 13.3,
+   "region90_angle_deg": 93,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 110,
+   "region50_parts": 2,
+   "region50_length_cm": 16.0,
+   "region50_width_cm": 5.0,
+   "nearest_edge": "left (x = 0)",
+   "distance_to_nearest_edge_cm": 12.9,
+   "nearest_transducer": "T11",
+   "distance_to_nearest_transducer_cm": 16.0,
+   "tof_map_peak_x_cm": 12.0,
+   "tof_map_peak_y_cm": 19.0,
+   "rapidw_map_peak_x_cm": 5.0,
+   "rapidw_map_peak_y_cm": 20.0,
+   "tof_rapidw_peak_distance_cm": 7.1,
+   "strongest_echo_paths": [
+    {
+     "path": "T6-T11",
+     "echo_score": 2.33
+    },
+    {
+     "path": "T6-T9",
+     "echo_score": 2.31
+    },
+    {
+     "path": "T5-T11",
+     "echo_score": 2.29
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T6-T12",
+     "damage_index": 0.0091
+    },
+    {
+     "path": "T4-T11",
+     "damage_index": 0.0063
+    },
+    {
+     "path": "T5-T11",
+     "damage_index": 0.006
+    }
+   ],
+   "warnings": [],
+   "region90_size_vs_median": "larger"
+  },
+  {
+   "damage": "D20",
+   "estimate_x_cm": 4.8,
+   "estimate_y_cm": 17.5,
+   "fusion_share_rapidw": 0.4,
+   "region90_area_cm2": 281,
+   "region90_parts": 4,
+   "region90_length_cm": 36.2,
+   "region90_width_cm": 4.2,
+   "region90_angle_deg": 91,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 52,
+   "region50_parts": 1,
+   "region50_length_cm": 26.7,
+   "region50_width_cm": 2.1,
+   "nearest_edge": "left (x = 0)",
+   "distance_to_nearest_edge_cm": 4.8,
+   "nearest_transducer": "T12",
+   "distance_to_nearest_transducer_cm": 14.5,
+   "tof_map_peak_x_cm": 13.0,
+   "tof_map_peak_y_cm": 22.0,
+   "rapidw_map_peak_x_cm": 5.0,
+   "rapidw_map_peak_y_cm": 20.0,
+   "tof_rapidw_peak_distance_cm": 8.2,
+   "strongest_echo_paths": [
+    {
+     "path": "T1-T11",
+     "echo_score": 2.5
+    },
+    {
+     "path": "T4-T11",
+     "echo_score": 2.11
+    },
+    {
+     "path": "T6-T11",
+     "echo_score": 1.88
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T6-T12",
+     "damage_index": 0.0096
+    },
+    {
+     "path": "T4-T11",
+     "damage_index": 0.0062
+    },
+    {
+     "path": "T3-T12",
+     "damage_index": 0.0046
+    }
+   ],
+   "warnings": [
+    "estimate within 8 cm of the left (x = 0) edge; the largest validation errors were for damages close to an edge",
+    "the 90 % region has 4 separate parts; the length and width refer to the largest"
+   ],
+   "region90_size_vs_median": "larger"
+  },
+  {
+   "damage": "D21",
+   "estimate_x_cm": 45.1,
+   "estimate_y_cm": 20.1,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 106,
+   "region90_parts": 1,
+   "region90_length_cm": 35.7,
+   "region90_width_cm": 3.0,
+   "region90_angle_deg": 90,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 38,
+   "region50_parts": 1,
+   "region50_length_cm": 21.4,
+   "region50_width_cm": 1.9,
+   "nearest_edge": "right (x = 50)",
+   "distance_to_nearest_edge_cm": 4.9,
+   "nearest_transducer": "T7",
+   "distance_to_nearest_transducer_cm": 17.1,
+   "tof_map_peak_x_cm": 43.0,
+   "tof_map_peak_y_cm": 6.0,
+   "rapidw_map_peak_x_cm": 45.0,
+   "rapidw_map_peak_y_cm": 20.0,
+   "tof_rapidw_peak_distance_cm": 14.1,
+   "strongest_echo_paths": [
+    {
+     "path": "T1-T10",
+     "echo_score": 2.78
+    },
+    {
+     "path": "T1-T7",
+     "echo_score": 2.49
+    },
+    {
+     "path": "T1-T8",
+     "echo_score": 2.22
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T1-T7",
+     "damage_index": 0.0162
+    },
+    {
+     "path": "T1-T10",
+     "damage_index": 0.012
+    },
+    {
+     "path": "T1-T8",
+     "damage_index": 0.0079
+    }
+   ],
+   "warnings": [
+    "estimate within 8 cm of the right (x = 50) edge; the largest validation errors were for damages close to an edge",
+    "the TOF and RAPID-W maps disagree by more than 10 cm"
+   ],
+   "region90_size_vs_median": "larger"
+  },
+  {
+   "damage": "D22",
+   "estimate_x_cm": 45.4,
+   "estimate_y_cm": 20.2,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 111,
+   "region90_parts": 1,
+   "region90_length_cm": 31.7,
+   "region90_width_cm": 3.5,
+   "region90_angle_deg": 91,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 40,
+   "region50_parts": 1,
+   "region50_length_cm": 21.7,
+   "region50_width_cm": 1.9,
+   "nearest_edge": "right (x = 50)",
+   "distance_to_nearest_edge_cm": 4.6,
+   "nearest_transducer": "T7",
+   "distance_to_nearest_transducer_cm": 17.2,
+   "tof_map_peak_x_cm": 47.0,
+   "tof_map_peak_y_cm": 22.0,
+   "rapidw_map_peak_x_cm": 45.0,
+   "rapidw_map_peak_y_cm": 40.0,
+   "tof_rapidw_peak_distance_cm": 18.1,
+   "strongest_echo_paths": [
+    {
+     "path": "T1-T7",
+     "echo_score": 2.62
+    },
+    {
+     "path": "T1-T8",
+     "echo_score": 2.27
+    },
+    {
+     "path": "T1-T10",
+     "echo_score": 2.26
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T1-T7",
+     "damage_index": 0.0152
+    },
+    {
+     "path": "T2-T8",
+     "damage_index": 0.0108
+    },
+    {
+     "path": "T1-T8",
+     "damage_index": 0.0107
+    }
+   ],
+   "warnings": [
+    "estimate within 8 cm of the right (x = 50) edge; the largest validation errors were for damages close to an edge",
+    "the TOF and RAPID-W maps disagree by more than 10 cm"
+   ],
+   "region90_size_vs_median": "larger"
+  },
+  {
+   "damage": "D23",
+   "estimate_x_cm": 45.4,
+   "estimate_y_cm": 20.0,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 83,
+   "region90_parts": 1,
+   "region90_length_cm": 31.9,
+   "region90_width_cm": 2.9,
+   "region90_angle_deg": 89,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 30,
+   "region50_parts": 1,
+   "region50_length_cm": 16.2,
+   "region50_width_cm": 2.0,
+   "nearest_edge": "right (x = 50)",
+   "distance_to_nearest_edge_cm": 4.6,
+   "nearest_transducer": "T7",
+   "distance_to_nearest_transducer_cm": 17.0,
+   "tof_map_peak_x_cm": 44.0,
+   "tof_map_peak_y_cm": 9.0,
+   "rapidw_map_peak_x_cm": 45.0,
+   "rapidw_map_peak_y_cm": 20.0,
+   "tof_rapidw_peak_distance_cm": 11.0,
+   "strongest_echo_paths": [
+    {
+     "path": "T1-T7",
+     "echo_score": 2.64
+    },
+    {
+     "path": "T1-T10",
+     "echo_score": 2.63
+    },
+    {
+     "path": "T1-T8",
+     "echo_score": 2.02
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T1-T7",
+     "damage_index": 0.0203
+    },
+    {
+     "path": "T1-T10",
+     "damage_index": 0.0073
+    },
+    {
+     "path": "T6-T7",
+     "damage_index": 0.0048
+    }
+   ],
+   "warnings": [
+    "estimate within 8 cm of the right (x = 50) edge; the largest validation errors were for damages close to an edge",
+    "the TOF and RAPID-W maps disagree by more than 10 cm"
+   ],
+   "region90_size_vs_median": "smaller or equal"
+  },
+  {
+   "damage": "D24",
+   "estimate_x_cm": 45.5,
+   "estimate_y_cm": 23.7,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 120,
+   "region90_parts": 1,
+   "region90_length_cm": 33.6,
+   "region90_width_cm": 3.6,
+   "region90_angle_deg": 91,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 35,
+   "region50_parts": 1,
+   "region50_length_cm": 18.0,
+   "region50_width_cm": 2.0,
+   "nearest_edge": "right (x = 50)",
+   "distance_to_nearest_edge_cm": 4.5,
+   "nearest_transducer": "T7",
+   "distance_to_nearest_transducer_cm": 20.7,
+   "tof_map_peak_x_cm": 46.0,
+   "tof_map_peak_y_cm": 24.0,
+   "rapidw_map_peak_x_cm": 45.0,
+   "rapidw_map_peak_y_cm": 45.0,
+   "tof_rapidw_peak_distance_cm": 21.0,
+   "strongest_echo_paths": [
+    {
+     "path": "T1-T10",
+     "echo_score": 2.23
+    },
+    {
+     "path": "T1-T7",
+     "echo_score": 2.23
+    },
+    {
+     "path": "T6-T10",
+     "echo_score": 2.01
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T1-T7",
+     "damage_index": 0.0084
+    },
+    {
+     "path": "T1-T10",
+     "damage_index": 0.0064
+    },
+    {
+     "path": "T2-T9",
+     "damage_index": 0.0052
+    }
+   ],
+   "warnings": [
+    "estimate within 8 cm of the right (x = 50) edge; the largest validation errors were for damages close to an edge",
+    "the TOF and RAPID-W maps disagree by more than 10 cm"
+   ],
+   "region90_size_vs_median": "larger"
+  },
+  {
+   "damage": "D25",
+   "estimate_x_cm": 24.6,
+   "estimate_y_cm": 11.0,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 71,
+   "region90_parts": 1,
+   "region90_length_cm": 12.9,
+   "region90_width_cm": 6.1,
+   "region90_angle_deg": 80,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 13,
+   "region50_parts": 1,
+   "region50_length_cm": 6.0,
+   "region50_width_cm": 2.5,
+   "nearest_edge": "bottom (y = 0)",
+   "distance_to_nearest_edge_cm": 11.0,
+   "nearest_transducer": "T10",
+   "distance_to_nearest_transducer_cm": 8.8,
+   "tof_map_peak_x_cm": 24.0,
+   "tof_map_peak_y_cm": 12.0,
+   "rapidw_map_peak_x_cm": 25.0,
+   "rapidw_map_peak_y_cm": 9.0,
+   "tof_rapidw_peak_distance_cm": 3.2,
+   "strongest_echo_paths": [
+    {
+     "path": "T6-T9",
+     "echo_score": 2.65
+    },
+    {
+     "path": "T1-T10",
+     "echo_score": 2.2
+    },
+    {
+     "path": "T2-T10",
+     "echo_score": 2.11
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T6-T9",
+     "damage_index": 0.0093
+    },
+    {
+     "path": "T1-T10",
+     "damage_index": 0.0085
+    },
+    {
+     "path": "T3-T12",
+     "damage_index": 0.0063
+    }
+   ],
+   "warnings": [],
+   "region90_size_vs_median": "smaller or equal"
+  },
+  {
+   "damage": "D26",
+   "estimate_x_cm": 29.0,
+   "estimate_y_cm": 5.0,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 88,
+   "region90_parts": 1,
+   "region90_length_cm": 16.7,
+   "region90_width_cm": 5.9,
+   "region90_angle_deg": 106,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 16,
+   "region50_parts": 2,
+   "region50_length_cm": 5.9,
+   "region50_width_cm": 2.0,
+   "nearest_edge": "bottom (y = 0)",
+   "distance_to_nearest_edge_cm": 5.0,
+   "nearest_transducer": "T9",
+   "distance_to_nearest_transducer_cm": 2.0,
+   "tof_map_peak_x_cm": 29.0,
+   "tof_map_peak_y_cm": 3.0,
+   "rapidw_map_peak_x_cm": 26.0,
+   "rapidw_map_peak_y_cm": 9.0,
+   "tof_rapidw_peak_distance_cm": 6.7,
+   "strongest_echo_paths": [
+    {
+     "path": "T6-T9",
+     "echo_score": 2.66
+    },
+    {
+     "path": "T4-T9",
+     "echo_score": 2.42
+    },
+    {
+     "path": "T2-T9",
+     "echo_score": 1.9
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T6-T9",
+     "damage_index": 0.0061
+    },
+    {
+     "path": "T5-T9",
+     "damage_index": 0.0058
+    },
+    {
+     "path": "T2-T9",
+     "damage_index": 0.0054
+    }
+   ],
+   "warnings": [
+    "estimate within 8 cm of the bottom (y = 0) edge; the largest validation errors were for damages close to an edge"
+   ],
+   "region90_size_vs_median": "larger"
+  },
+  {
+   "damage": "D27",
+   "estimate_x_cm": 22.5,
+   "estimate_y_cm": 6.2,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 36,
+   "region90_parts": 1,
+   "region90_length_cm": 10.6,
+   "region90_width_cm": 3.6,
+   "region90_angle_deg": 65,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 8,
+   "region50_parts": 1,
+   "region50_length_cm": 5.2,
+   "region50_width_cm": 1.9,
+   "nearest_edge": "bottom (y = 0)",
+   "distance_to_nearest_edge_cm": 6.2,
+   "nearest_transducer": "T10",
+   "distance_to_nearest_transducer_cm": 3.5,
+   "tof_map_peak_x_cm": 22.0,
+   "tof_map_peak_y_cm": 5.0,
+   "rapidw_map_peak_x_cm": 24.0,
+   "rapidw_map_peak_y_cm": 8.0,
+   "tof_rapidw_peak_distance_cm": 3.6,
+   "strongest_echo_paths": [
+    {
+     "path": "T6-T9",
+     "echo_score": 2.08
+    },
+    {
+     "path": "T1-T10",
+     "echo_score": 2.01
+    },
+    {
+     "path": "T3-T12",
+     "echo_score": 1.69
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T1-T10",
+     "damage_index": 0.0078
+    },
+    {
+     "path": "T3-T12",
+     "damage_index": 0.005
+    },
+    {
+     "path": "T6-T9",
+     "damage_index": 0.0038
+    }
+   ],
+   "warnings": [
+    "estimate within 8 cm of the bottom (y = 0) edge; the largest validation errors were for damages close to an edge"
+   ],
+   "region90_size_vs_median": "smaller or equal"
+  },
+  {
+   "damage": "D28",
+   "estimate_x_cm": 28.9,
+   "estimate_y_cm": 7.2,
+   "fusion_share_rapidw": 0.2,
+   "region90_area_cm2": 30,
+   "region90_parts": 1,
+   "region90_length_cm": 7.0,
+   "region90_width_cm": 4.6,
+   "region90_angle_deg": 102,
+   "region90_reaches_edge": false,
+   "region50_area_cm2": 5,
+   "region50_parts": 1,
+   "region50_length_cm": 3.2,
+   "region50_width_cm": 2.0,
+   "nearest_edge": "bottom (y = 0)",
+   "distance_to_nearest_edge_cm": 7.2,
+   "nearest_transducer": "T9",
+   "distance_to_nearest_transducer_cm": 4.2,
+   "tof_map_peak_x_cm": 23.0,
+   "tof_map_peak_y_cm": 0.0,
+   "rapidw_map_peak_x_cm": 26.0,
+   "rapidw_map_peak_y_cm": 8.0,
+   "tof_rapidw_peak_distance_cm": 8.5,
+   "strongest_echo_paths": [
+    {
+     "path": "T6-T9",
+     "echo_score": 2.69
+    },
+    {
+     "path": "T4-T9",
+     "echo_score": 2.51
+    },
+    {
+     "path": "T5-T9",
+     "echo_score": 2.05
+    }
+   ],
+   "strongest_rapidw_paths": [
+    {
+     "path": "T6-T9",
+     "damage_index": 0.0085
+    },
+    {
+     "path": "T5-T9",
+     "damage_index": 0.0061
+    },
+    {
+     "path": "T2-T9",
+     "damage_index": 0.0061
+    }
+   ],
+   "warnings": [
+    "estimate within 8 cm of the bottom (y = 0) edge; the largest validation errors were for damages close to an edge"
+   ],
+   "region90_size_vs_median": "smaller or equal"
+  }
+ ]
+}

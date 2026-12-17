@@ -5,7 +5,8 @@ scattered at the damage. The velocity of the A0 wave depends on the propagation 
 modelled with Mindlin plate theory, fitted to the arrival times of the direct waves, and compared with
 a physics-informed neural network (PINN). A particle filter searches for the damage position on the
 TOF score, and the score is combined with the RAPID-W map. The fused map is turned into a calibrated
-probability map of the damage position. A report layer that describes the result in text is planned.
+probability map of the damage position. A report layer writes a short inspection report for each
+result, from checked facts and retrieved passages of the documentation.
 
 This is work in progress. The experiments are in `experiments/`, one folder per phase. Each phase
 has a report (`PHASEn.md` in its folder); the main results are summarised below.
@@ -21,7 +22,7 @@ has a report (`PHASEn.md` in its folder); the main results are summarised below.
 | 6 | Fusion with RAPID-W | done |
 | 7 | Uncertainty and calibration | done |
 | 8 | Evaluation (significance tests, ablations) | done |
-| 9 | Report layer (retrieval and language model) | planned |
+| 9 | Report layer (retrieval and language model) | done |
 
 ## Method
 
@@ -119,6 +120,19 @@ With three other random seeds the mean is 3.40 to 3.42 cm, and the error of a da
 
 ![Evaluation](experiments/phase8/results/phase8_evaluation.png)
 
+### Report layer
+
+For each damage, a report with the sections Location, Confidence, Evidence and Caveats is written from
+facts computed without the labels (estimate, 90 % region, nearest edge and transducer, strongest paths,
+warnings) and up to 6 passages of the phase reports found with BM25. The local model qwen2.5:14b
+(Ollama) writes the text and cites the passages; a fixed template is the baseline. A checker requires
+every number to appear in the facts or a cited passage, and sends failing reports back for at most two
+rewrites. Over the 28 damages, 19 first drafts and 24 final reports have only grounded numbers (template
+28), no warning is missed and no citation is invalid. The remaining errors are a word-count line in
+three reports and a derived percentage in one. The checker tests numbers, not wording.
+
+![Reports](experiments/phase9/results/phase9_reports.png)
+
 ### Other frequencies
 
 All results above are for 40 kHz. The same chain was run at 60, 80, 100 and 120 kHz with every
@@ -150,7 +164,7 @@ This installs [RAPID-W](https://github.com/abbassi95/RAPID-W), which is used for
 transducer geometry and as the baseline method. For a local copy of RAPID-W, install it first with
 `pip install -e ..\RAPID-W`.
 
-## Reproducing Phases 5 to 8
+## Reproducing Phases 5 to 9
 
 Phases 5 and 6 use the results of Phases 3 and 4, so run those first (see their reports). Then:
 
@@ -187,6 +201,14 @@ no_ref, vel_M2, vel_M3, n1000, stages3, seed1, seed2). Then:
 $env:PYTHONPATH = "experiments/phase7"
 .venv\Scripts\python experiments\phase8\evaluate.py
 .venv\Scripts\python experiments\phase8\plot_phase8.py
+```
+
+Phase 9 (after Phase 8; needs Ollama with qwen2.5:14b, or use `--backend template`):
+
+```powershell
+.venv\Scripts\python experiments\phase9\facts.py
+.venv\Scripts\python experiments\phase9\report.py --backend both
+.venv\Scripts\python experiments\phase9\plot_phase9.py
 ```
 
 The frequency test (after Phase 6):

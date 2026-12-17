@@ -1,0 +1,1574 @@
+{
+ "template": {
+  "D1": {
+   "numbers": 25,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 2,
+   "invalid_citations": [],
+   "warnings": 2,
+   "warnings_missed": [],
+   "words": 147,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase3/PHASE3.md / Method"
+   ]
+  },
+  "D2": {
+   "numbers": 25,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 2,
+   "invalid_citations": [],
+   "warnings": 2,
+   "warnings_missed": [],
+   "words": 147,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase3/PHASE3.md / Method"
+   ]
+  },
+  "D3": {
+   "numbers": 25,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 2,
+   "invalid_citations": [],
+   "warnings": 2,
+   "warnings_missed": [],
+   "words": 147,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase3/PHASE3.md / Method"
+   ]
+  },
+  "D4": {
+   "numbers": 24,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 2,
+   "invalid_citations": [],
+   "warnings": 1,
+   "warnings_missed": [],
+   "words": 136,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D5": {
+   "numbers": 25,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 2,
+   "invalid_citations": [],
+   "warnings": 1,
+   "warnings_missed": [],
+   "words": 133,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D6": {
+   "numbers": 22,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 1,
+   "invalid_citations": [],
+   "warnings": 0,
+   "warnings_missed": [],
+   "words": 120,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D7": {
+   "numbers": 22,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 1,
+   "invalid_citations": [],
+   "warnings": 0,
+   "warnings_missed": [],
+   "words": 120,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D8": {
+   "numbers": 23,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 1,
+   "invalid_citations": [],
+   "warnings": 1,
+   "warnings_missed": [],
+   "words": 127,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D9": {
+   "numbers": 25,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 2,
+   "invalid_citations": [],
+   "warnings": 1,
+   "warnings_missed": [],
+   "words": 133,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D10": {
+   "numbers": 22,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 1,
+   "invalid_citations": [],
+   "warnings": 0,
+   "warnings_missed": [],
+   "words": 120,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D11": {
+   "numbers": 22,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 1,
+   "invalid_citations": [],
+   "warnings": 0,
+   "warnings_missed": [],
+   "words": 120,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D12": {
+   "numbers": 22,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 1,
+   "invalid_citations": [],
+   "warnings": 0,
+   "warnings_missed": [],
+   "words": 120,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D13": {
+   "numbers": 25,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 2,
+   "invalid_citations": [],
+   "warnings": 1,
+   "warnings_missed": [],
+   "words": 133,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D14": {
+   "numbers": 23,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 1,
+   "invalid_citations": [],
+   "warnings": 1,
+   "warnings_missed": [],
+   "words": 127,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D15": {
+   "numbers": 23,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 1,
+   "invalid_citations": [],
+   "warnings": 1,
+   "warnings_missed": [],
+   "words": 127,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D16": {
+   "numbers": 26,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 2,
+   "invalid_citations": [],
+   "warnings": 2,
+   "warnings_missed": [],
+   "words": 144,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase3/PHASE3.md / Method"
+   ]
+  },
+  "D17": {
+   "numbers": 24,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 2,
+   "invalid_citations": [],
+   "warnings": 1,
+   "warnings_missed": [],
+   "words": 136,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D18": {
+   "numbers": 26,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 2,
+   "invalid_citations": [],
+   "warnings": 2,
+   "warnings_missed": [],
+   "words": 144,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase3/PHASE3.md / Method"
+   ]
+  },
+  "D19": {
+   "numbers": 22,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 1,
+   "invalid_citations": [],
+   "warnings": 0,
+   "warnings_missed": [],
+   "words": 120,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D20": {
+   "numbers": 27,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 2,
+   "invalid_citations": [],
+   "warnings": 2,
+   "warnings_missed": [],
+   "words": 152,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "README.md / Uncertainty",
+    "experiments/phase3/PHASE3.md / Method"
+   ]
+  },
+  "D21": {
+   "numbers": 25,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 2,
+   "invalid_citations": [],
+   "warnings": 2,
+   "warnings_missed": [],
+   "words": 147,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase3/PHASE3.md / Method"
+   ]
+  },
+  "D22": {
+   "numbers": 25,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 2,
+   "invalid_citations": [],
+   "warnings": 2,
+   "warnings_missed": [],
+   "words": 147,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase3/PHASE3.md / Method"
+   ]
+  },
+  "D23": {
+   "numbers": 25,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 2,
+   "invalid_citations": [],
+   "warnings": 2,
+   "warnings_missed": [],
+   "words": 147,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase3/PHASE3.md / Method"
+   ]
+  },
+  "D24": {
+   "numbers": 25,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 2,
+   "invalid_citations": [],
+   "warnings": 2,
+   "warnings_missed": [],
+   "words": 147,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase3/PHASE3.md / Method"
+   ]
+  },
+  "D25": {
+   "numbers": 22,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 1,
+   "invalid_citations": [],
+   "warnings": 0,
+   "warnings_missed": [],
+   "words": 120,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D26": {
+   "numbers": 24,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 2,
+   "invalid_citations": [],
+   "warnings": 1,
+   "warnings_missed": [],
+   "words": 136,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D27": {
+   "numbers": 24,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 2,
+   "invalid_citations": [],
+   "warnings": 1,
+   "warnings_missed": [],
+   "words": 136,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D28": {
+   "numbers": 24,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 2,
+   "invalid_citations": [],
+   "warnings": 1,
+   "warnings_missed": [],
+   "words": 136,
+   "sections_ok": true,
+   "seconds": 0.0,
+   "drafts": 1,
+   "first_draft": null,
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  }
+ },
+ "qwen": {
+  "D1": {
+   "numbers": 22,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 3,
+   "invalid_citations": [],
+   "warnings": 2,
+   "warnings_missed": [],
+   "words": 187,
+   "sections_ok": true,
+   "seconds": 30.7,
+   "drafts": 2,
+   "first_draft": {
+    "numbers": 21,
+    "ungrounded": [],
+    "from_cited_source": 0,
+    "citations": 3,
+    "invalid_citations": [],
+    "warnings": 2,
+    "warnings_missed": [
+     "the TOF and RAPID-W maps disagree by more than 10 cm"
+    ],
+    "words": 184,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase3/PHASE3.md / Method"
+   ]
+  },
+  "D2": {
+   "numbers": 25,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 4,
+   "invalid_citations": [],
+   "warnings": 2,
+   "warnings_missed": [],
+   "words": 191,
+   "sections_ok": true,
+   "seconds": 17.0,
+   "drafts": 1,
+   "first_draft": {
+    "numbers": 25,
+    "ungrounded": [],
+    "from_cited_source": 0,
+    "citations": 4,
+    "invalid_citations": [],
+    "warnings": 2,
+    "warnings_missed": [],
+    "words": 191,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase3/PHASE3.md / Method"
+   ]
+  },
+  "D3": {
+   "numbers": 24,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 3,
+   "invalid_citations": [],
+   "warnings": 2,
+   "warnings_missed": [],
+   "words": 171,
+   "sections_ok": true,
+   "seconds": 16.5,
+   "drafts": 1,
+   "first_draft": {
+    "numbers": 24,
+    "ungrounded": [],
+    "from_cited_source": 0,
+    "citations": 3,
+    "invalid_citations": [],
+    "warnings": 2,
+    "warnings_missed": [],
+    "words": 171,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase3/PHASE3.md / Method"
+   ]
+  },
+  "D4": {
+   "numbers": 23,
+   "ungrounded": [
+    "225"
+   ],
+   "from_cited_source": 0,
+   "citations": 5,
+   "invalid_citations": [],
+   "warnings": 1,
+   "warnings_missed": [],
+   "words": 178,
+   "sections_ok": true,
+   "seconds": 47.4,
+   "drafts": 3,
+   "first_draft": {
+    "numbers": 23,
+    "ungrounded": [
+     "229"
+    ],
+    "from_cited_source": 0,
+    "citations": 5,
+    "invalid_citations": [],
+    "warnings": 1,
+    "warnings_missed": [],
+    "words": 178,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D5": {
+   "numbers": 30,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 5,
+   "invalid_citations": [],
+   "warnings": 1,
+   "warnings_missed": [],
+   "words": 236,
+   "sections_ok": true,
+   "seconds": 58.7,
+   "drafts": 3,
+   "first_draft": {
+    "numbers": 31,
+    "ungrounded": [
+     "80",
+     "20"
+    ],
+    "from_cited_source": 0,
+    "citations": 5,
+    "invalid_citations": [],
+    "warnings": 1,
+    "warnings_missed": [],
+    "words": 239,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D6": {
+   "numbers": 20,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 4,
+   "invalid_citations": [],
+   "warnings": 0,
+   "warnings_missed": [],
+   "words": 149,
+   "sections_ok": true,
+   "seconds": 16.1,
+   "drafts": 1,
+   "first_draft": {
+    "numbers": 20,
+    "ungrounded": [],
+    "from_cited_source": 0,
+    "citations": 4,
+    "invalid_citations": [],
+    "warnings": 0,
+    "warnings_missed": [],
+    "words": 149,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D7": {
+   "numbers": 23,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 4,
+   "invalid_citations": [],
+   "warnings": 0,
+   "warnings_missed": [],
+   "words": 164,
+   "sections_ok": true,
+   "seconds": 16.9,
+   "drafts": 1,
+   "first_draft": {
+    "numbers": 23,
+    "ungrounded": [],
+    "from_cited_source": 0,
+    "citations": 4,
+    "invalid_citations": [],
+    "warnings": 0,
+    "warnings_missed": [],
+    "words": 164,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D8": {
+   "numbers": 31,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 2,
+   "invalid_citations": [],
+   "warnings": 1,
+   "warnings_missed": [],
+   "words": 205,
+   "sections_ok": true,
+   "seconds": 38.6,
+   "drafts": 2,
+   "first_draft": {
+    "numbers": 32,
+    "ungrounded": [
+     "20",
+     "80"
+    ],
+    "from_cited_source": 0,
+    "citations": 2,
+    "invalid_citations": [],
+    "warnings": 1,
+    "warnings_missed": [],
+    "words": 208,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D9": {
+   "numbers": 33,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 3,
+   "invalid_citations": [],
+   "warnings": 1,
+   "warnings_missed": [],
+   "words": 215,
+   "sections_ok": true,
+   "seconds": 21.2,
+   "drafts": 1,
+   "first_draft": {
+    "numbers": 33,
+    "ungrounded": [],
+    "from_cited_source": 0,
+    "citations": 3,
+    "invalid_citations": [],
+    "warnings": 1,
+    "warnings_missed": [],
+    "words": 215,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D10": {
+   "numbers": 23,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 2,
+   "invalid_citations": [],
+   "warnings": 0,
+   "warnings_missed": [],
+   "words": 195,
+   "sections_ok": true,
+   "seconds": 18.0,
+   "drafts": 1,
+   "first_draft": {
+    "numbers": 23,
+    "ungrounded": [],
+    "from_cited_source": 0,
+    "citations": 2,
+    "invalid_citations": [],
+    "warnings": 0,
+    "warnings_missed": [],
+    "words": 195,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D11": {
+   "numbers": 20,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 4,
+   "invalid_citations": [],
+   "warnings": 0,
+   "warnings_missed": [],
+   "words": 174,
+   "sections_ok": true,
+   "seconds": 17.2,
+   "drafts": 1,
+   "first_draft": {
+    "numbers": 20,
+    "ungrounded": [],
+    "from_cited_source": 0,
+    "citations": 4,
+    "invalid_citations": [],
+    "warnings": 0,
+    "warnings_missed": [],
+    "words": 174,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D12": {
+   "numbers": 19,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 2,
+   "invalid_citations": [],
+   "warnings": 0,
+   "warnings_missed": [],
+   "words": 183,
+   "sections_ok": true,
+   "seconds": 17.3,
+   "drafts": 1,
+   "first_draft": {
+    "numbers": 19,
+    "ungrounded": [],
+    "from_cited_source": 0,
+    "citations": 2,
+    "invalid_citations": [],
+    "warnings": 0,
+    "warnings_missed": [],
+    "words": 183,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D13": {
+   "numbers": 28,
+   "ungrounded": [
+    "20"
+   ],
+   "from_cited_source": 0,
+   "citations": 5,
+   "invalid_citations": [],
+   "warnings": 1,
+   "warnings_missed": [],
+   "words": 225,
+   "sections_ok": true,
+   "seconds": 58.5,
+   "drafts": 3,
+   "first_draft": {
+    "numbers": 28,
+    "ungrounded": [
+     "20"
+    ],
+    "from_cited_source": 0,
+    "citations": 5,
+    "invalid_citations": [],
+    "warnings": 1,
+    "warnings_missed": [],
+    "words": 219,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D14": {
+   "numbers": 18,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 4,
+   "invalid_citations": [],
+   "warnings": 1,
+   "warnings_missed": [],
+   "words": 156,
+   "sections_ok": true,
+   "seconds": 16.3,
+   "drafts": 1,
+   "first_draft": {
+    "numbers": 18,
+    "ungrounded": [],
+    "from_cited_source": 0,
+    "citations": 4,
+    "invalid_citations": [],
+    "warnings": 1,
+    "warnings_missed": [],
+    "words": 156,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D15": {
+   "numbers": 17,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 2,
+   "invalid_citations": [],
+   "warnings": 1,
+   "warnings_missed": [],
+   "words": 174,
+   "sections_ok": true,
+   "seconds": 16.6,
+   "drafts": 1,
+   "first_draft": {
+    "numbers": 17,
+    "ungrounded": [],
+    "from_cited_source": 0,
+    "citations": 2,
+    "invalid_citations": [],
+    "warnings": 1,
+    "warnings_missed": [],
+    "words": 174,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D16": {
+   "numbers": 24,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 4,
+   "invalid_citations": [],
+   "warnings": 2,
+   "warnings_missed": [],
+   "words": 154,
+   "sections_ok": true,
+   "seconds": 17.5,
+   "drafts": 1,
+   "first_draft": {
+    "numbers": 24,
+    "ungrounded": [],
+    "from_cited_source": 0,
+    "citations": 4,
+    "invalid_citations": [],
+    "warnings": 2,
+    "warnings_missed": [],
+    "words": 154,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase3/PHASE3.md / Method"
+   ]
+  },
+  "D17": {
+   "numbers": 25,
+   "ungrounded": [
+    "225"
+   ],
+   "from_cited_source": 0,
+   "citations": 4,
+   "invalid_citations": [],
+   "warnings": 1,
+   "warnings_missed": [],
+   "words": 181,
+   "sections_ok": true,
+   "seconds": 51.0,
+   "drafts": 3,
+   "first_draft": {
+    "numbers": 25,
+    "ungrounded": [
+     "229"
+    ],
+    "from_cited_source": 0,
+    "citations": 4,
+    "invalid_citations": [],
+    "warnings": 1,
+    "warnings_missed": [],
+    "words": 181,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D18": {
+   "numbers": 26,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 5,
+   "invalid_citations": [],
+   "warnings": 2,
+   "warnings_missed": [],
+   "words": 188,
+   "sections_ok": true,
+   "seconds": 36.6,
+   "drafts": 2,
+   "first_draft": {
+    "numbers": 26,
+    "ungrounded": [
+     "20"
+    ],
+    "from_cited_source": 0,
+    "citations": 5,
+    "invalid_citations": [],
+    "warnings": 2,
+    "warnings_missed": [],
+    "words": 188,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase3/PHASE3.md / Method"
+   ]
+  },
+  "D19": {
+   "numbers": 24,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 2,
+   "invalid_citations": [],
+   "warnings": 0,
+   "warnings_missed": [],
+   "words": 200,
+   "sections_ok": true,
+   "seconds": 19.2,
+   "drafts": 1,
+   "first_draft": {
+    "numbers": 24,
+    "ungrounded": [],
+    "from_cited_source": 0,
+    "citations": 2,
+    "invalid_citations": [],
+    "warnings": 0,
+    "warnings_missed": [],
+    "words": 200,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D20": {
+   "numbers": 22,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 3,
+   "invalid_citations": [],
+   "warnings": 2,
+   "warnings_missed": [],
+   "words": 178,
+   "sections_ok": true,
+   "seconds": 17.8,
+   "drafts": 1,
+   "first_draft": {
+    "numbers": 22,
+    "ungrounded": [],
+    "from_cited_source": 0,
+    "citations": 3,
+    "invalid_citations": [],
+    "warnings": 2,
+    "warnings_missed": [],
+    "words": 178,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "README.md / Uncertainty",
+    "experiments/phase3/PHASE3.md / Method"
+   ]
+  },
+  "D21": {
+   "numbers": 28,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 5,
+   "invalid_citations": [],
+   "warnings": 2,
+   "warnings_missed": [],
+   "words": 173,
+   "sections_ok": true,
+   "seconds": 18.9,
+   "drafts": 1,
+   "first_draft": {
+    "numbers": 28,
+    "ungrounded": [],
+    "from_cited_source": 0,
+    "citations": 5,
+    "invalid_citations": [],
+    "warnings": 2,
+    "warnings_missed": [],
+    "words": 173,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase3/PHASE3.md / Method"
+   ]
+  },
+  "D22": {
+   "numbers": 26,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 4,
+   "invalid_citations": [],
+   "warnings": 2,
+   "warnings_missed": [],
+   "words": 158,
+   "sections_ok": true,
+   "seconds": 17.5,
+   "drafts": 1,
+   "first_draft": {
+    "numbers": 26,
+    "ungrounded": [],
+    "from_cited_source": 0,
+    "citations": 4,
+    "invalid_citations": [],
+    "warnings": 2,
+    "warnings_missed": [],
+    "words": 158,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase3/PHASE3.md / Method"
+   ]
+  },
+  "D23": {
+   "numbers": 23,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 5,
+   "invalid_citations": [],
+   "warnings": 2,
+   "warnings_missed": [],
+   "words": 177,
+   "sections_ok": true,
+   "seconds": 17.7,
+   "drafts": 1,
+   "first_draft": {
+    "numbers": 23,
+    "ungrounded": [],
+    "from_cited_source": 0,
+    "citations": 5,
+    "invalid_citations": [],
+    "warnings": 2,
+    "warnings_missed": [],
+    "words": 177,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase3/PHASE3.md / Method"
+   ]
+  },
+  "D24": {
+   "numbers": 22,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 3,
+   "invalid_citations": [],
+   "warnings": 2,
+   "warnings_missed": [],
+   "words": 168,
+   "sections_ok": true,
+   "seconds": 17.0,
+   "drafts": 1,
+   "first_draft": {
+    "numbers": 22,
+    "ungrounded": [],
+    "from_cited_source": 0,
+    "citations": 3,
+    "invalid_citations": [],
+    "warnings": 2,
+    "warnings_missed": [],
+    "words": 168,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase3/PHASE3.md / Method"
+   ]
+  },
+  "D25": {
+   "numbers": 26,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 2,
+   "invalid_citations": [],
+   "warnings": 0,
+   "warnings_missed": [],
+   "words": 207,
+   "sections_ok": true,
+   "seconds": 19.8,
+   "drafts": 1,
+   "first_draft": {
+    "numbers": 26,
+    "ungrounded": [],
+    "from_cited_source": 0,
+    "citations": 2,
+    "invalid_citations": [],
+    "warnings": 0,
+    "warnings_missed": [],
+    "words": 207,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D26": {
+   "numbers": 25,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 5,
+   "invalid_citations": [],
+   "warnings": 1,
+   "warnings_missed": [],
+   "words": 202,
+   "sections_ok": true,
+   "seconds": 36.9,
+   "drafts": 2,
+   "first_draft": {
+    "numbers": 26,
+    "ungrounded": [
+     "80",
+     "20"
+    ],
+    "from_cited_source": 0,
+    "citations": 5,
+    "invalid_citations": [],
+    "warnings": 1,
+    "warnings_missed": [],
+    "words": 202,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D27": {
+   "numbers": 22,
+   "ungrounded": [],
+   "from_cited_source": 0,
+   "citations": 5,
+   "invalid_citations": [],
+   "warnings": 1,
+   "warnings_missed": [],
+   "words": 169,
+   "sections_ok": true,
+   "seconds": 49.9,
+   "drafts": 3,
+   "first_draft": {
+    "numbers": 24,
+    "ungrounded": [
+     "80",
+     "20"
+    ],
+    "from_cited_source": 0,
+    "citations": 5,
+    "invalid_citations": [],
+    "warnings": 1,
+    "warnings_missed": [],
+    "words": 183,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  },
+  "D28": {
+   "numbers": 25,
+   "ungrounded": [
+    "225"
+   ],
+   "from_cited_source": 0,
+   "citations": 5,
+   "invalid_citations": [],
+   "warnings": 1,
+   "warnings_missed": [],
+   "words": 188,
+   "sections_ok": true,
+   "seconds": 51.3,
+   "drafts": 3,
+   "first_draft": {
+    "numbers": 25,
+    "ungrounded": [
+     "229"
+    ],
+    "from_cited_source": 0,
+    "citations": 5,
+    "invalid_citations": [],
+    "warnings": 1,
+    "warnings_missed": [],
+    "words": 188,
+    "sections_ok": true
+   },
+   "sources": [
+    "experiments/phase6/PHASE6.md / Results",
+    "experiments/phase7/PHASE7.md / Method",
+    "experiments/phase8/PHASE8.md / Results",
+    "experiments/phase7/PHASE7.md / Results",
+    "experiments/phase3/PHASE3.md / Method",
+    "experiments/phase6/PHASE6.md / Method"
+   ]
+  }
+ },
+ "summary": {
+  "template": {
+   "reports": 28,
+   "numbers": 672,
+   "ungrounded_numbers": 0,
+   "reports_fully_grounded": 28,
+   "numbers_from_cited_sources": 0,
+   "citations": 46,
+   "invalid_citations": 0,
+   "warnings": 31,
+   "warnings_missed": 0,
+   "reports_with_all_sections": 28,
+   "mean_words": 134.6,
+   "mean_seconds": 0.0,
+   "mean_drafts": 1.0
+  },
+  "qwen": {
+   "reports": 28,
+   "numbers": 674,
+   "ungrounded_numbers": 4,
+   "reports_fully_grounded": 24,
+   "numbers_from_cited_sources": 0,
+   "citations": 104,
+   "invalid_citations": 0,
+   "warnings": 31,
+   "warnings_missed": 0,
+   "reports_with_all_sections": 28,
+   "mean_words": 183.8,
+   "mean_seconds": 27.8,
+   "mean_drafts": 1.57,
+   "first_draft": {
+    "ungrounded_numbers": 13,
+    "reports_fully_grounded": 19,
+    "warnings_missed": 1,
+    "invalid_citations": 0
+   }
+  }
+ }
+}
