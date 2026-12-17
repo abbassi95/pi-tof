@@ -74,6 +74,20 @@ Estimates for every damage are in `experiments/phase6/media/fig3_gallery.png`. T
 how the TOF map builds up path by path (`gif1_bands.gif`) and how the fused map changes with the share
 of RAPID-W (`gif3_fusion_share.gif`).
 
+### Other frequencies
+
+All results above are for 40 kHz. The same chain was run at 60, 80, 100 and 120 kHz with every
+setting frozen at its 40 kHz value; only the velocity fit on the direct waves, the matched filter and
+the noise floor were recomputed. The fused particle filter then has a mean error of 6.6, 13.9, 12.2 and
+25.6 cm. The main cause is the velocity fit: above 60 kHz the direct-wave peaks give 913 to 1025 m/s,
+and at 120 kHz the fit locks onto the S0 mode (1882 m/s), while the echoes are fitted best at about
+1225 to 1275 m/s at all frequencies. With that velocity, chosen using the true positions and therefore
+only a check, the grid fusion reaches 4.5 cm at 80 kHz. RAPID-W alone also gets worse with frequency
+(9.5 cm at 40 kHz, 13 to 24 cm above). The method is therefore evaluated at 40 kHz only; a velocity rule
+that works at higher frequencies without labels is left open.
+
+![Frequency test](experiments/frequencies/results/frequencies.png)
+
 ## Data
 
 Open Guided Waves (OGW) dataset 1 (Open Source), CFRP plate with 12 transducers, healthy baselines and 28 damage
@@ -106,6 +120,16 @@ $env:PYTHONPATH = "experiments/phase5;experiments/phase6"
 ```
 
 The particle filter takes about 7 s per damage.
+
+The frequency test (after Phase 6):
+
+```powershell
+$env:PYTHONPATH = "experiments/phase5;experiments/phase6;experiments/frequencies"
+foreach ($f in 40, 60, 80, 100, 120) { .venv\Scripts\python experiments\frequencies\run_frequency.py --freq $f }
+foreach ($f in 60, 80, 100, 120) { .venv\Scripts\python experiments\frequencies\run_frequency.py --freq $f --velocity-40 }
+foreach ($f in 40, 60, 80, 100, 120) { .venv\Scripts\python experiments\frequencies\velocity_scan.py --freq $f }
+.venv\Scripts\python experiments\frequencies\plot_frequencies.py
+```
 
 ## Related work
 
