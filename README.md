@@ -8,7 +8,7 @@ TOF score, and the score is combined with the RAPID-W map. The fused map is turn
 probability map of the damage position. A report layer that describes the result in text is planned.
 
 This is work in progress. The experiments are in `experiments/`, one folder per phase. Phases 0 to 4
-have a report (`PHASEn.md`); Phases 5 to 7 are summarised below.
+have a report (`PHASEn.md`); Phases 5 to 8 are summarised below.
 
 | Phase | Content | Status |
 |---|---|---|
@@ -20,7 +20,7 @@ have a report (`PHASEn.md`); Phases 5 to 7 are summarised below.
 | 5 | Particle filter on the TOF score | done |
 | 6 | Fusion with RAPID-W | done |
 | 7 | Uncertainty and calibration | done |
-| 8 | Evaluation (significance tests, ablations) | planned |
+| 8 | Evaluation (significance tests, ablations) | done |
 | 9 | Report layer (retrieval and language model) | planned |
 
 ## Method
@@ -51,22 +51,28 @@ direct wave on paths that pass close to the damage.
 
 ## Results
 
-Localisation error on the 28 damages of OGW dataset 1 at 40 kHz:
+Localisation error on the 28 damages of OGW dataset 1 at 40 kHz. The interval is a 90 % bootstrap
+interval of the mean; p is a two-sided sign-flip permutation test of the paired difference to the last
+row.
 
-| Method | Mean | Median | Within 3 cm |
-|---|---|---|---|
-| RAPID-W (closest healthy baseline) | 9.5 cm | 8.2 cm | 12 |
-| TOF method of the thesis (corrected time base) | 5.9 cm | 5.0 cm | 8 |
-| TOF map (Phase 4) | 5.9 cm | 3.7 cm | 13 |
-| Particle filter, TOF score (Phase 5) | 4.2 cm | 3.8 cm | 7 |
-| Particle filter, TOF score and RAPID-W (Phase 6) | 3.4 cm | 2.5 cm | 18 |
+| Method | Mean (90 % interval) | Median | Within 3 cm | p |
+|---|---|---|---|---|
+| RAPID-W, fixed baseline | 10.5 cm (7.4 to 13.7) | 6.6 cm | 12 | 0.002 |
+| RAPID-W, closest healthy baseline (OBS) | 9.5 cm (6.7 to 12.5) | 8.2 cm | 12 | 0.002 |
+| TOF method of the thesis (corrected time base) | 5.9 cm (4.6 to 7.4) | 5.0 cm | 8 | 0.010 |
+| TOF map (Phase 4) | 5.9 cm (4.2 to 7.8) | 3.7 cm | 13 | 0.026 |
+| Particle filter, TOF score (Phase 5) | 4.2 cm (3.5 to 4.9) | 3.8 cm | 7 | 0.44 |
+| Fused map (Phase 6) | 3.7 cm (2.7 to 4.9) | 2.2 cm | 18 | 0.98 |
+| Particle filter, TOF score and RAPID-W (Phase 6) | 3.7 cm (2.8 to 4.7) | 2.6 cm | 17 | |
 
-Against the Phase 5 filter, the fused filter is better on 16 damages and worse on 6; the 90 % bootstrap
-interval of the difference in mean error is -1.4 to -0.05 cm. Against the TOF method of the thesis it
-is -3.9 to -1.1 cm. The edge weight of the Phase 5 filter was chosen after looking at the errors, so its
-row is slightly optimistic. The largest errors remain for damages close to the left plate edge (D4
-13 cm, D17 11 cm). The size of the final particle cloud does not yet predict the error (correlation
-0.16), so it is not used as an uncertainty (see below).
+All settings of the last two rows are chosen without the test damage (leave one damage out). For the
+fused filter this gives a = 0.2 in 27 folds and a = 0.4 for D20, whose error then rises from 0.5 to
+9.2 cm; with a = 0.2 for all damages the mean would be 3.4 cm. The fused filter is clearly better than
+RAPID-W and the TOF method of the thesis. Against the Phase 5 filter it has more damages within 3 cm
+(17 against 7) and is better on 16 damages and worse on 7, but the difference in mean error is not
+significant (90 % interval of the difference -1.3 to +0.5 cm). The edge weight of the Phase 5 filter was
+chosen after looking at the errors, so its row is slightly optimistic. The largest errors remain for
+damages close to the left plate edge (D4 13 cm, D17 11 cm).
 
 ![Results](experiments/phase6/media/fig2_results.png)
 
@@ -89,6 +95,29 @@ and D21 and D23, which the filter places within 3 cm but the map does not. The f
 on the same 28 damages, so the coverage is slightly optimistic.
 
 ![Uncertainty](experiments/phase7/results/phase7_uncertainty.png)
+
+### Ablations
+
+Each variant of the fused filter changes one thing against the Phase 6 filter (a = 0.2, mean 3.42 cm):
+
+| Variant | Mean | Change (90 % interval) | p |
+|---|---|---|---|
+| No RAPID-W (a = 0) | 5.71 cm | +2.29 (+1.0 to +3.8) | 0.001 |
+| RAPID-W only (a = 1) | 8.79 cm | +5.37 (+3.0 to +8.0) | 0.001 |
+| RAPID-W with fixed baseline | 3.56 cm | +0.13 (-0.3 to +0.6) | 0.72 |
+| No healthy reference in the echo score | 3.52 cm | +0.10 (-0.1 to +0.3) | 0.67 |
+| Velocity M2 (Bayesian Mindlin) | 4.85 cm | +1.43 (+0.2 to +2.8) | 0.09 |
+| Velocity M3 (PINN) | 4.78 cm | +1.36 (+0.3 to +2.6) | 0.07 |
+| 1000 particles instead of 4000 | 3.36 cm | -0.06 (-0.1 to 0.0) | 0.06 |
+| 3 stages instead of 5 (60, 25, 10 us) | 4.15 cm | +0.73 (+0.2 to +1.3) | 0.03 |
+
+The fusion with RAPID-W is the part that matters most. The direction-dependent velocity models do not
+help at 40 kHz: with M2 or M3 the median stays about the same, but a few damages get large errors.
+With three other random seeds the mean is 3.40 to 3.42 cm, and the error of a damage changes by
+0.06 cm on average. With the settings chosen per fold, the 90 % region of the Phase 7 posterior contains
+24 of the 28 damages (mean radius 5.9 cm). The full tables are in `experiments/phase8/results/tables.md`.
+
+![Evaluation](experiments/phase8/results/phase8_evaluation.png)
 
 ### Other frequencies
 
@@ -121,7 +150,7 @@ This installs [RAPID-W](https://github.com/abbassi95/RAPID-W), which is used for
 transducer geometry and as the baseline method. For a local copy of RAPID-W, install it first with
 `pip install -e ..\RAPID-W`.
 
-## Reproducing Phases 5 to 7
+## Reproducing Phases 5 to 8
 
 Phases 5 and 6 use the results of Phases 3 and 4, so run those first (see their reports). Then:
 
@@ -142,6 +171,22 @@ Phase 7 (after Phase 6):
 ```powershell
 .venv\Scripts\python experiments\phase7\uncertainty.py
 .venv\Scripts\python experiments\phase7\plot_phase7.py
+```
+
+Phase 8 (after Phase 7; the ablations run the filter 12 times):
+
+```powershell
+.venv\Scripts\python experiments\phase8\ablations.py --tag full
+.venv\Scripts\python experiments\phase8\ablations.py --tag nested_d20 --a 0.4 --damages 19
+```
+
+The other variants are listed at the top of `ablations.py` (tags no_rapidw, rapidw_only, rapidw_fixed,
+no_ref, vel_M2, vel_M3, n1000, stages3, seed1, seed2). Then:
+
+```powershell
+$env:PYTHONPATH = "experiments/phase7"
+.venv\Scripts\python experiments\phase8\evaluate.py
+.venv\Scripts\python experiments\phase8\plot_phase8.py
 ```
 
 The frequency test (after Phase 6):

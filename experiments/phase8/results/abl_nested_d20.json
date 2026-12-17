@@ -1,0 +1,29 @@
+{
+ "tag": "nested_d20",
+ "args": {
+  "tag": "nested_d20",
+  "a": 0.4,
+  "rapidw": "obs",
+  "ref": "mean",
+  "velocity": "M0",
+  "n": 4000,
+  "stages": "60,40,25,15,10",
+  "seed_offset": 0,
+  "damages": "19"
+ },
+ "curve_fit_err_m_s": 0.0,
+ "mean_cm": 9.200227573660785,
+ "median_cm": 9.200227573660785,
+ "within_3cm": 0,
+ "rows": [
+  {
+   "damage": 19,
+   "err_cm": 9.200227573660785,
+   "est_cm": [
+    4.812803181958507,
+    17.51050839259851
+   ],
+   "spread_cm": 6.819114293652927
+  }
+ ]
+}
