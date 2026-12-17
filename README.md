@@ -4,11 +4,11 @@ Damage localisation with guided waves in composite plates, from the time of flig
 scattered at the damage. The velocity of the A0 wave depends on the propagation direction; it is
 modelled with Mindlin plate theory, fitted to the arrival times of the direct waves, and compared with
 a physics-informed neural network (PINN). A particle filter searches for the damage position on the
-TOF score, and the score is combined with the RAPID-W map. An uncertainty estimate and a report layer
-that describes the result in text are planned.
+TOF score, and the score is combined with the RAPID-W map. The fused map is turned into a calibrated
+probability map of the damage position. A report layer that describes the result in text is planned.
 
 This is work in progress. The experiments are in `experiments/`, one folder per phase. Phases 0 to 4
-have a report (`PHASEn.md`); Phases 5 and 6 are summarised below.
+have a report (`PHASEn.md`); Phases 5 to 7 are summarised below.
 
 | Phase | Content | Status |
 |---|---|---|
@@ -19,8 +19,8 @@ have a report (`PHASEn.md`); Phases 5 and 6 are summarised below.
 | 4 | Probabilistic TOF map | done |
 | 5 | Particle filter on the TOF score | done |
 | 6 | Fusion with RAPID-W | done |
-| 7 | Uncertainty and calibration | planned |
-| 8 | Evaluation (significance tests, ablations, other frequencies) | planned |
+| 7 | Uncertainty and calibration | done |
+| 8 | Evaluation (significance tests, ablations) | planned |
 | 9 | Report layer (retrieval and language model) | planned |
 
 ## Method
@@ -66,13 +66,29 @@ interval of the difference in mean error is -1.4 to -0.05 cm. Against the TOF me
 is -3.9 to -1.1 cm. The edge weight of the Phase 5 filter was chosen after looking at the errors, so its
 row is slightly optimistic. The largest errors remain for damages close to the left plate edge (D4
 13 cm, D17 11 cm). The size of the final particle cloud does not yet predict the error (correlation
-0.16), so it is not used as an uncertainty.
+0.16), so it is not used as an uncertainty (see below).
 
 ![Results](experiments/phase6/media/fig2_results.png)
 
 Estimates for every damage are in `experiments/phase6/media/fig3_gallery.png`. Two more animations show
 how the TOF map builds up path by path (`gif1_bands.gif`) and how the fused map changes with the share
 of RAPID-W (`gif3_fusion_share.gif`).
+
+### Uncertainty
+
+The fused map F is turned into a probability map p(x), proportional to exp(F(x) / T). The temperature
+T is fitted by maximum likelihood of the true positions, leaving one damage out (T = 0.15 to 0.16 in
+all folds). The highest-probability region that holds 90 % of p contains the true position for 24 of
+the 28 damages, the 50 % region for 16; with 28 damages, 22 to 28 and 10 to 18 are within the range
+expected by chance. The 90 % regions have a mean area equal to a circle of 6.0 cm radius. A circle of
+the same radius around every estimate, calibrated in the same way, needs 10.6 cm for 26 of 28. The final
+particle cloud of the filter is overconfident: its 50 % region contains 7 of the 28 damages. The size
+of the region does not rank the errors (rank correlation 0.05), and no simple label-free measure was
+found that does (best 0.25). The four damages outside the 90 % region are D4 and D17 at the left edge,
+and D21 and D23, which the filter places within 3 cm but the map does not. The fusion weight was chosen
+on the same 28 damages, so the coverage is slightly optimistic.
+
+![Uncertainty](experiments/phase7/results/phase7_uncertainty.png)
 
 ### Other frequencies
 
@@ -105,7 +121,7 @@ This installs [RAPID-W](https://github.com/abbassi95/RAPID-W), which is used for
 transducer geometry and as the baseline method. For a local copy of RAPID-W, install it first with
 `pip install -e ..\RAPID-W`.
 
-## Reproducing Phases 5 and 6
+## Reproducing Phases 5 to 7
 
 Phases 5 and 6 use the results of Phases 3 and 4, so run those first (see their reports). Then:
 
@@ -120,6 +136,13 @@ $env:PYTHONPATH = "experiments/phase5;experiments/phase6"
 ```
 
 The particle filter takes about 7 s per damage.
+
+Phase 7 (after Phase 6):
+
+```powershell
+.venv\Scripts\python experiments\phase7\uncertainty.py
+.venv\Scripts\python experiments\phase7\plot_phase7.py
+```
 
 The frequency test (after Phase 6):
 
