@@ -3,11 +3,12 @@
 Damage localisation with guided waves in composite plates, from the time of flight (TOF) of the waves
 scattered at the damage. The velocity of the A0 wave depends on the propagation direction; it is
 modelled with Mindlin plate theory, fitted to the arrival times of the direct waves, and compared with
-a physics-informed neural network (PINN). The TOF map will be combined with RAPID-W and given an
-uncertainty, and a report layer will describe the result in text.
+a physics-informed neural network (PINN). A particle filter searches for the damage position on the
+TOF score, and the score is combined with the RAPID-W map. An uncertainty estimate and a report layer
+that describes the result in text are planned.
 
-This is work in progress. The experiments are in `experiments/`, one folder per phase, each with a
-report (`PHASEn.md`).
+This is work in progress. The experiments are in `experiments/`, one folder per phase. Phases 0 to 4
+have a report (`PHASEn.md`); Phases 5 and 6 are summarised below.
 
 | Phase | Content | Status |
 |---|---|---|
@@ -16,10 +17,62 @@ report (`PHASEn.md`).
 | 2 | Direction-dependent velocity models (isotropic, Mindlin, Bayesian Mindlin fit, PINN) | done |
 | 3 | Features of the waves scattered at the damage | done |
 | 4 | Probabilistic TOF map | done |
-| 5 | Fusion with RAPID-W | planned |
-| 6 | Uncertainty and calibration | planned |
-| 7 | Evaluation on all damage cases | planned |
-| 8 | Report layer (retrieval and language model) | planned |
+| 5 | Particle filter on the TOF score | done |
+| 6 | Fusion with RAPID-W | done |
+| 7 | Uncertainty and calibration | planned |
+| 8 | Evaluation (significance tests, ablations, other frequencies) | planned |
+| 9 | Report layer (retrieval and language model) | planned |
+
+## Method
+
+For every path between an actuator and a sensor, the echo signal is the matched-filter envelope of the
+difference between the damaged measurement and the closest healthy baseline, divided by the noise level
+of the healthy measurements. A point on the plate gets a high TOF score when the echo signal is high at
+the arrival times that a scatterer at this point would produce on all 36 paths (figure, panels a to c).
+RAPID-W gives a second map from the paths whose signal changed (panel d). Both maps are standardised
+and added, with 80 % weight on the TOF score and 20 % on RAPID-W (panel e). The weight was chosen by
+leaving one damage out; the same value was chosen in 27 of the 28 folds.
+
+![Method](experiments/phase6/media/fig1_method.png)
+
+A particle filter then searches for the damage position on the fused score (panel f). It starts with
+4000 random positions and narrows the time tolerance in five stages from 60 to 10 us. In each stage
+the positions that fit many paths are kept and moved a little, so the cloud of hypotheses shrinks from
+about 20 cm to 2 cm.
+
+![Particle filter](experiments/phase6/media/gif2_particle_filter.gif)
+
+The velocity is the isotropic fit of the Phase 3 refit (1166 m/s). Letting each hypothesis also choose its own
+velocity curve does not find the right velocity: the score prefers about 6 % higher velocities because
+of the leftover of the direct wave, and the preferred value depends on where the echo window starts.
+Scoring only separate peaks of the echo signal removes this bias but loses most of the position
+information (mean error 14 to 16 cm), because the useful part of the signal comes right after the
+direct wave on paths that pass close to the damage.
+
+## Results
+
+Localisation error on the 28 damages of OGW dataset 1 at 40 kHz:
+
+| Method | Mean | Median | Within 3 cm |
+|---|---|---|---|
+| RAPID-W (closest healthy baseline) | 9.5 cm | 8.2 cm | 12 |
+| TOF method of the thesis (corrected time base) | 5.9 cm | 5.0 cm | 8 |
+| TOF map (Phase 4) | 5.9 cm | 3.7 cm | 13 |
+| Particle filter, TOF score (Phase 5) | 4.2 cm | 3.8 cm | 7 |
+| Particle filter, TOF score and RAPID-W (Phase 6) | 3.4 cm | 2.5 cm | 18 |
+
+Against the Phase 5 filter, the fused filter is better on 16 damages and worse on 6; the 90 % bootstrap
+interval of the difference in mean error is -1.4 to -0.05 cm. Against the TOF method of the thesis it
+is -3.9 to -1.1 cm. The edge weight of the Phase 5 filter was chosen after looking at the errors, so its
+row is slightly optimistic. The largest errors remain for damages close to the left plate edge (D4
+13 cm, D17 11 cm). The size of the final particle cloud does not yet predict the error (correlation
+0.16), so it is not used as an uncertainty.
+
+![Results](experiments/phase6/media/fig2_results.png)
+
+Estimates for every damage are in `experiments/phase6/media/fig3_gallery.png`. Two more animations show
+how the TOF map builds up path by path (`gif1_bands.gif`) and how the fused map changes with the share
+of RAPID-W (`gif3_fusion_share.gif`).
 
 ## Data
 
@@ -37,6 +90,22 @@ python -m venv .venv
 This installs [RAPID-W](https://github.com/abbassi95/RAPID-W), which is used for data loading, the
 transducer geometry and as the baseline method. For a local copy of RAPID-W, install it first with
 `pip install -e ..\RAPID-W`.
+
+## Reproducing Phases 5 and 6
+
+Phases 5 and 6 use the results of Phases 3 and 4, so run those first (see their reports). Then:
+
+```powershell
+$env:RAPIDW_DATA_DIR = "path\to\data"
+$env:PYTHONPATH = "experiments/phase5;experiments/phase6"
+.venv\Scripts\python experiments\phase5\healthy_z.py
+.venv\Scripts\python experiments\phase5\run_pf.py --ref mean
+.venv\Scripts\python experiments\phase6\fusion.py
+.venv\Scripts\python experiments\phase6\pf_fusion.py
+.venv\Scripts\python experiments\phase6\make_media.py
+```
+
+The particle filter takes about 7 s per damage.
 
 ## Related work
 
