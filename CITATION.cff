@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "There is no paper about this software yet. Please cite the repository."
+title: "PI-TOF: physics-informed probabilistic time-of-flight damage localisation, fused with RAPID-W"
+type: software
+version: 0.0.1
+license: MIT
+repository-code: "https://github.com/abbassi95/pi-tof"
+authors:
+  - family-names: Abbassi
+    given-names: Abderrahim
+references:
+  - type: conference-paper
+    title: "A weighted correction of RAPID for precise damage localization in composites using guided waves and principal component analysis"
+    authors:
+      - family-names: Abbassi
+        given-names: Abderrahim
+      - family-names: Römgens
+        given-names: Niklas
+      - family-names: Dörpinghaus
+        given-names: Arved
+      - family-names: Lomazzi
+        given-names: Luca
+      - family-names: Grießmann
+        given-names: Tanja
+      - family-names: Rolfes
+        given-names: Raimund
+    conference:
+      name: "11th European Workshop on Structural Health Monitoring (EWSHM 2024)"
+    year: 2024
+    doi: 10.58286/29828
