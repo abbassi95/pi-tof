@@ -18,5 +18,24 @@ dependencies = [
 keywords = ["structural health monitoring", "guided waves", "time of flight", "damage localization",
             "physics-informed neural network", "uncertainty"]
 
+[project.optional-dependencies]
+viz = ["font-source-sans-pro", "imageio-ffmpeg", "pillow>=9"]
+dev = ["pytest", "ruff"]
+
+[project.urls]
+Repository = "https://github.com/abbassi95/pi-tof"
+
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 150
+include = ["visualization/**/*.py", "tests/**/*.py"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+ignore = ["E501", "B007", "B905"]
