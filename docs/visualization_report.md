@@ -81,12 +81,11 @@ figures and GIFs were not changed.
 ## Tests
 
 With the measurements and arrays all 55 tests pass. In a copy that contains only the files of the repository 45 pass and 10 are
-skipped because they need the arrays.
+skipped because they need the arrays. The CI workflow gives the same result on Linux, after a new installation of the
+package and of RAPID-W from GitHub.
 
 ## Not done or not verified
 
-- The CI workflow has not run yet, because nothing was pushed.
-- The installation from GitHub in a new environment was not tried; the tests ran with a local copy of RAPID-W.
 - The figures that show signals, maps or particles cannot be drawn from the repository alone. The licence of the
   measurement arrays has to be clarified before example data can be added.
 - The wave field is an illustration. It was compared with the fitted group velocities and the arrival of the direct
