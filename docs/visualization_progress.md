@@ -11,5 +11,5 @@ Status of the redesign of the figures, animations and documentation.
 - [x] README, gallery, reproduction notes, development history
 - [x] Tests and a light CI workflow
 - [x] Report of the inspection ([visualization_report.md](visualization_report.md))
-- [ ] CI workflow run on GitHub (starts with the first push)
+- [x] CI workflow run on GitHub
 - [ ] Licence of the measurement arrays clarified, so that example data could be added
